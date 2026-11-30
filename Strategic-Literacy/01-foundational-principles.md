@@ -146,8 +146,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Be wary of the sweet words of a swindler. - Panchatantra
 > 1. Greed inevitably leads to misery. - Panchatantra
 > 1. Wit can overcome even the most powerful adversaries. - Panchatantra
-> 1. Gather all the facts before accepting what you are told. - Panchatantra - **Here**
-> 1. One's true nature will eventually be revealed. - Panchatantra
+> 1. Gather all the facts before accepting what you are told. - Panchatantra
+> 1. One's true nature will eventually be revealed. - Panchatantra - **Here**
 > 1. Beware of the cunning and powerful. - Panchatantra
 > 1. Give your word with care, and keep it with honor. - Panchatantra
 > 1. Target the source of the enemy's power. - Panchatantra
@@ -216,7 +216,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 
 > 1. Happiness is not something readymade. It comes from your own actions. - Dalai Lama XIV
 > 1. It is better to be happy than to be right. - Anonymous
-> 1. Do not let small things ruin your happiness. Choose to be happy instead. - Anonymous - **Seven**
+> 1. Do not let small things ruin your happiness. Choose to be happy instead. - Anonymous
 > 1. Sometimes it is better to let things go than to hold on to them. - Anonymous
 > 1. The greatest wealth is health. - Virgil
 > 1. Happiness is not by chance, but by choice. - Jim Rohn
@@ -226,7 +226,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 
 ## Dreams and Goals
 
-> 1. Believe you can and you are halfway there. - Theodore Roosevelt
+> 1. Believe you can and you are halfway there. - Theodore Roosevelt - **Seven**
 > 1. The future belongs to those who believe in the beauty of their dreams. - Eleanor Roosevelt
 > 1. Dream big and dare to fail. - Norman Vaughan
 > 1. Go confidently in the direction of your dreams. Live the life you have imagined. - Henry David Thoreau

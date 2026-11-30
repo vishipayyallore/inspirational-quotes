@@ -81,6 +81,15 @@
 **Antonyms**: inconveniences, hardships, deficiencies
 
 
+## Amoral
+
+**Meaning**: Not concerned with whether actions are right or wrong; different from immoral, which means morally wrong.
+**Usage**: "The amoral decision-maker considered only whether the plan would succeed." - The decision was made without regard to moral principles.
+**Grammar**: Adjective
+**Synonyms**: nonmoral, ethically indifferent, unconcerned with morality
+**Antonyms**: moral, ethical, principled
+
+
 ## Annihilate
 
 **Meaning**: To destroy completely or wipe out.
@@ -241,6 +250,15 @@
 **Grammar**: Adverb
 **Synonyms**: shrewdly, cleverly, perceptively
 **Antonyms**: foolishly, unwisely, carelessly
+
+
+## Asymmetric
+
+**Meaning**: Unequal or not balanced; for binary data, a measure treats one outcome as more important than the other.
+**Usage**: "For an asymmetric disease indicator, a positive result may matter more than a negative one." - The two outcomes have different importance.
+**Grammar**: Adjective; technical term in data analysis
+**Synonyms**: unequal, unbalanced, disproportionate
+**Antonyms**: symmetric, balanced, equal
 
 
 ## Augmented
@@ -423,6 +441,15 @@
 **Antonyms**: refusal, withdrawal, surrender
 
 
+## Binary
+
+**Meaning**: Having or using only two possible values or states.
+**Usage**: "A binary attribute can record whether a test result is positive or negative." - The attribute has exactly two possible values.
+**Grammar**: Adjective; noun in computing and data analysis
+**Synonyms**: two-valued, dichotomous, two-state
+**Antonyms**: multivalued, nonbinary
+
+
 ## Bloodies
 
 **Meaning**: Causes something to become covered with blood or to bleed.
@@ -430,6 +457,15 @@
 **Grammar**: Verb (third-person singular of bloody/bloodies)
 **Synonyms**: wounds, stains with blood, makes bleed
 **Antonyms**: heals, cleans, bandages
+
+
+## Blunders
+
+**Meaning**: Serious or careless mistakes.
+**Usage**: "The analyst corrected several blunders before publishing the report." - The analyst fixed significant errors.
+**Grammar**: Plural noun; singular: blunder
+**Synonyms**: mistakes, errors, lapses
+**Antonyms**: successes, achievements, sound decisions
 
 
 ## Blunt
@@ -718,6 +754,15 @@
 **Grammar**: Noun phrase
 **Synonyms**: fraudsters, swindlers, scammers
 **Antonyms**: honest people, whistleblowers, sincere actors
+
+
+## Conceal
+
+**Meaning**: To hide something or keep it from being seen or known.
+**Usage**: "The witness tried to conceal the truth." - The witness attempted to keep the truth hidden.
+**Grammar**: Verb
+**Synonyms**: hide, cover, disguise
+**Antonyms**: reveal, expose, disclose
 
 
 ## Concealing
@@ -1071,13 +1116,40 @@
 **Antonyms**: secure, fasten, hold
 
 
+## Data Discretization
+
+**Meaning**: Converting numeric data into a limited set of categories or intervals.
+**Usage**: "The analyst used data discretization to group ages into child, adult, and senior categories." - Numeric ages were converted into discrete groups.
+**Grammar**: Noun; technical term in data analysis
+**Synonyms**: binning, categorization, interval grouping
+**Antonyms**: continuous representation, data continuity
+
+
 ## Data Mining
 
-**Meaning**: Notes on describing data distributions: a unimodal frequency curve has one peak. A symmetric distribution is bell-shaped with Mean = Median = Mode. A positively skewed distribution has a long right tail and Mean > Median > Mode; a negatively skewed distribution has a long left tail and Mode > Median > Mean. Quantiles divide sorted data into equal parts. Quartiles are the three points (Q1, Q2, Q3) that divide data into four equal parts; percentiles are the 99 points that divide data into 100 parts, and Q1 is the 25th percentile. The interquartile range covers the middle 50% of data. The mean is the average (sum / N); the median is the middle sorted value (Q2, or the 50th percentile); and the mode is the most frequent value and the peak of a frequency curve. IQR = Q3 - Q1; potential outliers are below Q1 - 1.5 × IQR or above Q3 + 1.5 × IQR.
+**Meaning**: Finding useful patterns in large datasets. Related notes on describing data distributions: a unimodal frequency curve has one peak. A symmetric distribution is bell-shaped with Mean = Median = Mode. A positively skewed distribution has a long right tail and Mean > Median > Mode; a negatively skewed distribution has a long left tail and Mode > Median > Mean. Quantiles divide sorted data into equal parts. Quartiles are the three points (Q1, Q2, Q3) that divide data into four equal parts; percentiles are the 99 points that divide data into 100 parts, and Q1 is the 25th percentile. The interquartile range covers the middle 50% of data. The mean is the average (sum / N); the median is the middle sorted value (Q2, or the 50th percentile); and the mode is the most frequent value and the peak of a frequency curve. IQR = Q3 - Q1; potential outliers are below Q1 - 1.5 × IQR or above Q3 + 1.5 × IQR.
 **Usage**: "Use the distribution's shape, mean, median, mode, and IQR to summarize the data and identify potential outliers."
 **Grammar**: Noun (technical term)
 **Synonyms**: statistical data analysis, data exploration
 **Antonyms**: none
+
+
+## Data Normalization
+
+**Meaning**: Scaling data to a common range or standard so values can be compared consistently.
+**Usage**: "Data normalization scaled the measurements to the same range before analysis." - Values were rescaled to make comparisons more consistent.
+**Grammar**: Noun; technical term in data analysis
+**Synonyms**: scaling, rescaling, standardization
+**Antonyms**: unscaled data, denormalization
+
+
+## Data Reduction
+
+**Meaning**: Reducing the size or complexity of a dataset while preserving its useful information.
+**Usage**: "Data reduction made the dataset smaller while retaining the patterns needed for analysis." - Less data was kept without losing the relevant meaning.
+**Grammar**: Noun; technical term in data analysis
+**Synonyms**: data compression, dimensionality reduction, summarization
+**Antonyms**: data expansion, data enlargement
 
 
 ## Dazzled
@@ -1384,6 +1456,15 @@
 **Grammar**: Noun (plural of dwelling)
 **Synonyms**: homes, residences, abodes
 **Antonyms**: workplaces, public spaces, open land
+
+
+## Enormous
+
+**Meaning**: Extremely large in size, amount, or degree.
+**Usage**: "The archive contained an enormous number of records." - It contained a very large number of records.
+**Grammar**: Adjective
+**Synonyms**: huge, immense, gigantic, colossal
+**Antonyms**: tiny, minute, small
 
 
 ## Exhaust
@@ -2168,6 +2249,15 @@
 **Antonyms**: obscure, unknown, undistinguished
 
 
+## Impediment
+
+**Meaning**: Something that blocks, delays, or makes progress difficult.
+**Usage**: "Limited access to the records became an impediment to the analysis." - The restriction made progress more difficult.
+**Grammar**: Noun
+**Synonyms**: obstacle, hindrance, barrier
+**Antonyms**: aid, assistance, advantage
+
+
 ## Inadvertently
 
 **Meaning**: Unintentionally or by mistake.
@@ -2283,6 +2373,15 @@
 **Grammar**: Adjective
 **Synonyms**: subtle, unnoticed, unobtrusive
 **Antonyms**: conspicuous, noticeable, obvious
+
+
+## Incurred
+
+**Meaning**: Experienced or became subject to something, especially a cost, loss, or liability.
+**Usage**: "The project incurred additional costs after the delay." - The project suffered those costs as a result.
+**Grammar**: Verb (past tense and past participle of incur)
+**Synonyms**: experienced, sustained, suffered
+**Antonyms**: avoided, escaped
 
 
 ## Indispensable
@@ -2699,6 +2798,24 @@
 **Antonyms**: repelled, deterred, discouraged
 
 
+## Luring
+
+**Meaning**: Attracting or tempting someone, sometimes into a trap.
+**Usage**: "The false offer was luring people into a risky scheme." - It was tempting them to take part.
+**Grammar**: Verb (present participle of lure); also a noun
+**Synonyms**: enticing, tempting, attracting
+**Antonyms**: deterring, repelling, discouraging
+
+
+## Malleable
+
+**Meaning**: Easily shaped, changed, or influenced.
+**Usage**: "The malleable material took the shape of the mold." - It was easy to shape.
+**Grammar**: Adjective
+**Synonyms**: pliable, flexible, adaptable, impressionable
+**Antonyms**: rigid, inflexible, resistant
+
+
 ## Maneuver
 
 **Meaning**: A skillful or strategic move; also, to move or guide something with skill.
@@ -2843,6 +2960,15 @@
 **Antonyms**: mildly, pleasantly, kindly
 
 
+## Moronic
+
+**Meaning**: Extremely foolish or stupid.
+**Usage**: "It was a moronic mistake to ignore the warning." - The mistake showed very poor judgment.
+**Grammar**: Adjective; informal and insulting
+**Synonyms**: foolish, idiotic, senseless
+**Antonyms**: sensible, intelligent, wise
+
+
 ## Mortality
 
 **Meaning**: The state of being subject to death; in statistics, the incidence of death within a population.
@@ -2897,6 +3023,15 @@
 **Antonyms**: civilian, noncombatant
 
 
+## Muster
+
+**Meaning**: To gather or assemble people or things; to summon courage, strength, or support.
+**Usage**: "She mustered the courage to present her findings." - She gathered the confidence she needed.
+**Grammar**: Verb; also a noun meaning an assembled group
+**Synonyms**: gather, assemble, summon, rally
+**Antonyms**: disperse, scatter, disband
+
+
 ## Naive
 
 **Meaning**: Inexperienced or too trusting, often because of limited knowledge or judgment.
@@ -2913,6 +3048,15 @@
 **Grammar**: Verb (past tense), adjective
 **Synonyms**: cut, chipped, stolen
 **Antonyms**: intact, uncut, returned
+
+
+## Nominal Attributes
+
+**Meaning**: Categorical attributes whose values are names or labels with no inherent order or ranking.
+**Usage**: "Hair color is a nominal attribute because black, blonde, and brown are labels without a ranking." - The categories have no natural order.
+**Grammar**: Plural noun phrase; technical term in data analysis
+**Synonyms**: categorical attributes, nominal variables
+**Antonyms**: ordinal attributes, ranked variables
 
 
 ## Nonchalance
@@ -2958,6 +3102,15 @@
 **Grammar**: Noun
 **Synonyms**: subtlety, distinction, shade
 **Antonyms**: bluntness, simplicity, obviousness
+
+
+## Numeric
+
+**Meaning**: Expressed as numbers and representing a quantity or measurable value.
+**Usage**: "Age is recorded as a numeric attribute when stored as a number of years." - The value represents a quantity.
+**Grammar**: Adjective; also a noun in computing
+**Synonyms**: numerical, quantitative, measurable
+**Antonyms**: categorical, qualitative
 
 
 ## Nunnery
@@ -3066,6 +3219,15 @@
 **Grammar**: Noun
 **Synonyms**: grove, fruit farm, plantation
 **Antonyms**: barren land, wasteland
+
+
+## Ordinal
+
+**Meaning**: Having values with a meaningful order or ranking, though the gaps between ranks may not be equal.
+**Usage**: "Small, medium, and large form ordinal categories because they have a natural order." - The categories can be ranked.
+**Grammar**: Adjective; also a noun in data analysis
+**Synonyms**: ranked, ordered, sequential
+**Antonyms**: nominal, unordered
 
 
 ## Orient
@@ -3395,7 +3557,7 @@
 ## Potent
 
 **Meaning**: Powerful or able to produce a strong effect.
-**Usage**: "A few clear words can be a potent reminder." - They can have a strong effect.
+**Usage**: "A few clear words can be a potent reminder." - They can have a strong effect; this word also appeared in the 26-Jul-2026 list and recurred on 27-Jul-2026.
 **Grammar**: Adjective
 **Synonyms**: powerful, effective, influential
 **Antonyms**: weak, ineffective, powerless
@@ -3569,6 +3731,15 @@
 **Grammar**: Noun
 **Synonyms**: proposal, offer, thesis
 **Antonyms**: refusal, rejection, denial
+
+
+## Proximity Measures
+
+**Meaning**: Measures that describe how close or similar two data points are; they may express similarity, dissimilarity, or distance.
+**Usage**: "The clustering method compared records using proximity measures." - It evaluated how similar or far apart the records were.
+**Grammar**: Plural noun phrase; technical term in data analysis
+**Synonyms**: similarity measures, distance measures, closeness measures
+**Antonyms**: none (no direct antonym)
 
 
 ## Prudent
@@ -4560,6 +4731,15 @@
 **Antonyms**: rise, ascend, retreat
 
 
+## Symmetric
+
+**Meaning**: In a binary attribute, describing two possible outcomes that are considered equally important.
+**Usage**: "A symmetric binary attribute gives equal importance to both values." - Neither outcome is treated as more important.
+**Grammar**: Adjective; technical term in data analysis
+**Synonyms**: balanced, equal, reciprocal
+**Antonyms**: asymmetric, unbalanced
+
+
 ## Tamed
 
 **Meaning**: Made less wild or easier to control.
@@ -4680,7 +4860,7 @@
 ## Transgression
 
 **Meaning**: The act of breaking or going beyond a rule, law, or moral limit.
-**Usage**: "The court treated the broken oath as a serious transgression." - The oath-breaking violated an accepted rule.
+**Usage**: "The court treated the broken oath as a serious transgression." - The oath-breaking violated an accepted rule; the word was revisited in the 27-Jul-2026 list.
 **Grammar**: Noun
 **Synonyms**: violation, offense, breach
 **Antonyms**: obedience, compliance, observance
