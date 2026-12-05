@@ -147,8 +147,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Greed inevitably leads to misery. - Panchatantra
 > 1. Wit can overcome even the most powerful adversaries. - Panchatantra
 > 1. Gather all the facts before accepting what you are told. - Panchatantra
-> 1. One's true nature will eventually be revealed. - Panchatantra - **Here**
-> 1. Beware of the cunning and powerful. - Panchatantra
+> 1. One's true nature will eventually be revealed. - Panchatantra
+> 1. Beware of the cunning and powerful. - Panchatantra - **Here**
 > 1. Give your word with care, and keep it with honor. - Panchatantra
 > 1. Target the source of the enemy's power. - Panchatantra
 > 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
@@ -226,14 +226,14 @@ And when we do wrong to others, that too finds its way back — in this life, or
 
 ## Dreams and Goals
 
-> 1. Believe you can and you are halfway there. - Theodore Roosevelt - **Seven**
+> 1. Believe you can and you are halfway there. - Theodore Roosevelt
 > 1. The future belongs to those who believe in the beauty of their dreams. - Eleanor Roosevelt
 > 1. Dream big and dare to fail. - Norman Vaughan
 > 1. Go confidently in the direction of your dreams. Live the life you have imagined. - Henry David Thoreau
 > 1. If you can dream it, you can achieve it. - Zig Ziglar
 > 1. You can, you should, and if you are brave enough to start, you will. - Stephen King
 > 1. Ships do not sink because of water around them, ships sink because of water that gets into them. - Anonymous
-> 1. The biggest adventure you can take is to live the life of your dreams. - Oprah Winfrey
+> 1. The biggest adventure you can take is to live the life of your dreams. - Oprah Winfrey - **Seven**
 > 1. What lies behind us and what lies before us are tiny matters compared to what lies within us. - Ralph Waldo Emerson
 > 1. If you want to achieve greatness, stop asking for permission. - Anonymous
 
