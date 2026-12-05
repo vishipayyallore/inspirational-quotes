@@ -261,6 +261,15 @@
 **Antonyms**: symmetric, balanced, equal
 
 
+## Audacity
+
+**Meaning**: Bold rudeness or daring.
+**Usage**: "She had the audacity to challenge the unfair decision." - She showed boldness by speaking up.
+**Grammar**: Noun
+**Synonyms**: boldness, daring, nerve
+**Antonyms**: timidity, caution, restraint
+
+
 ## Augmented
 
 **Meaning**: Increased, enhanced, or added to.
@@ -873,6 +882,15 @@
 **Antonyms**: clarify, explain, confirm
 
 
+## Conjure
+
+**Meaning**: To make something appear by magic or imagine it.
+**Usage**: "The story helped him conjure an image of a distant island." - He imagined the island.
+**Grammar**: Verb
+**Synonyms**: evoke, imagine, summon
+**Antonyms**: dispel, banish
+
+
 ## Conniving
 
 **Meaning**: Scheming, cunning, or secretly planning something dishonest.
@@ -1287,6 +1305,15 @@
 **Antonyms**: minor, comforting, restorative
 
 
+## Dilemma
+
+**Meaning**: A difficult choice between two options.
+**Usage**: "She faced a dilemma: stay in her job or accept a new opportunity." - Both choices had consequences.
+**Grammar**: Noun
+**Synonyms**: predicament, quandary, difficult choice
+**Antonyms**: clear choice, easy decision
+
+
 ## Disarray
 
 **Meaning**: A state of disorder or confusion.
@@ -1330,6 +1357,15 @@
 **Grammar**: Adjective
 **Synonyms**: contemptuous, scornful, dismissive
 **Antonyms**: respectful, admiring, appreciative
+
+
+## Disenchantment
+
+**Meaning**: Loss of magic or belief; disappointment.
+**Usage**: "His disenchantment with the plan grew when it failed to help the community." - He lost his earlier belief in the plan.
+**Grammar**: Noun
+**Synonyms**: disappointment, disillusionment, dissatisfaction
+**Antonyms**: enchantment, enthusiasm, satisfaction
 
 
 ## Dispenser
@@ -1772,6 +1808,15 @@
 **Antonyms**: critical, disparaging, insulting
 
 
+## Flatters
+
+**Meaning**: Praises someone falsely to impress or gain favor.
+**Usage**: "He flatters his manager to win her approval." - His praise is intended to gain favor.
+**Grammar**: Verb (third-person singular of flatter)
+**Synonyms**: praises insincerely, fawns over, compliments
+**Antonyms**: criticizes, disparages
+
+
 ## Flaunting
 
 **Meaning**: Showing something off proudly or conspicuously, often to impress others.
@@ -1790,6 +1835,24 @@
 **Antonyms**: honesty, fairness, reimburse
 
 
+## Flitting
+
+**Meaning**: Moving quickly or fluttering from place to place.
+**Usage**: "Butterflies were flitting among the flowers." - They moved lightly and quickly between flowers.
+**Grammar**: Verb (present participle of flit)
+**Synonyms**: fluttering, darting, moving swiftly
+**Antonyms**: lingering, staying, remaining
+
+
+## Flocks
+
+**Meaning**: Groups of birds or sheep; also, crowds of people.
+**Usage**: "Flocks of birds gathered near the lake." - Several groups of birds came together.
+**Grammar**: Plural noun (singular: flock); also a verb form
+**Synonyms**: groups, herds, crowds
+**Antonyms**: individuals, solitary animals
+
+
 ## Foe
 
 **Meaning**: An enemy or opponent.
@@ -1806,6 +1869,15 @@
 **Grammar**: Noun (plural)
 **Synonyms**: quirks, shortcomings, frailties
 **Antonyms**: strengths, virtues, merits
+
+
+## Foists
+
+**Meaning**: Forces something upon someone or imposes it unfairly.
+**Usage**: "He foists unwanted tasks on his coworkers." - He unfairly imposes tasks on them.
+**Grammar**: Verb (third-person singular of foist)
+**Synonyms**: imposes, forces, thrusts upon
+**Antonyms**: accepts, takes back, withdraws
 
 
 ## Foment
@@ -1905,6 +1977,15 @@
 **Grammar**: Adjective
 **Synonyms**: awkward, clumsy, unsophisticated
 **Antonyms**: graceful, polished, sophisticated
+
+
+## Gazed
+
+**Meaning**: Looked steadily.
+**Usage**: "She gazed at the stars in the clear night sky." - She looked at them steadily.
+**Grammar**: Verb (past tense and past participle of gaze)
+**Synonyms**: looked steadily, stared, regarded
+**Antonyms**: glanced away, looked away
 
 
 ## Generosity
@@ -2195,6 +2276,15 @@
 **Antonyms**: order, arrangement, uniformity
 
 
+## Horns
+
+**Meaning**: Hard growths on the heads of some animals; also used in "the horns of a dilemma" for two difficult choices.
+**Usage**: "He was on the horns of a dilemma, unsure which option to choose." - He faced two difficult alternatives.
+**Grammar**: Plural noun (singular: horn)
+**Synonyms**: animal horns; alternatives, choices (in the dilemma expression)
+**Antonyms**: N/A (no direct antonym)
+
+
 ## Hunch
 
 **Meaning**: A feeling or guess based on intuition
@@ -2454,6 +2544,15 @@
 **Grammar**: Verb
 **Synonyms**: anger, provoke, ignite
 **Antonyms**: calm, soothe, reduce
+
+
+## Infuriate
+
+**Meaning**: To make someone extremely angry.
+**Usage**: "The unfair accusation could infuriate even a patient person." - The accusation could cause intense anger.
+**Grammar**: Verb
+**Synonyms**: enrage, anger, outrage
+**Antonyms**: calm, soothe, pacify
 
 
 ## Ingrate
@@ -3122,6 +3221,15 @@
 **Antonyms**: N/A (a type of place)
 
 
+## Oblique
+
+**Meaning**: Indirect, slanted, or not straightforward.
+**Usage**: "She made an oblique reference to the disagreement." - She mentioned it indirectly.
+**Grammar**: Adjective
+**Synonyms**: indirect, slanted, angled
+**Antonyms**: direct, straight, explicit
+
+
 ## Obscure
 
 **Meaning**: As a verb, to hide or make something unclear; as an adjective, not known or not easily understood.
@@ -3309,6 +3417,15 @@
 **Grammar**: Adjective
 **Synonyms**: open, public, apparent
 **Antonyms**: covert, hidden, secret
+
+
+## Overwhelming
+
+**Meaning**: Too much to handle; very strong.
+**Usage**: "The amount of work felt overwhelming at first." - It seemed too much to manage.
+**Grammar**: Adjective; also the present participle of overwhelm
+**Synonyms**: overpowering, immense, intense
+**Antonyms**: manageable, mild, limited
 
 
 ## Oysters
@@ -3543,6 +3660,15 @@
 **Grammar**: Proper noun (abbreviation; probability term)
 **Synonyms**: point probability function, discrete probability function, mass function
 **Antonyms**: CDF (cumulative probability), PDF (continuous density), interval-only estimate
+
+
+## Poses
+
+**Meaning**: Presents something, such as a question or problem; also, postures or positions.
+**Usage**: "The new rule poses a challenge for the team." - It presents a difficulty for them.
+**Grammar**: Verb (third-person singular of pose); also plural noun (singular: pose)
+**Synonyms**: presents, raises; postures, positions
+**Antonyms**: resolves, answers (for a question or problem)
 
 
 ## Posterity
@@ -4803,6 +4929,15 @@
 **Antonyms**: pull, withdraw, retreat
 
 
+## Thumbscrew
+
+**Meaning**: An old device used to cause pain; also, a means of applying pressure.
+**Usage**: "The deadline became a thumbscrew that pressured the team to act." - The word is used figuratively for pressure.
+**Grammar**: Noun
+**Synonyms**: pressure, coercion (figuratively)
+**Antonyms**: relief, freedom (figuratively)
+
+
 ## Tightrope
 
 **Meaning**: A rope stretched tight; also a risky, delicate situation
@@ -4810,6 +4945,24 @@
 **Grammar**: Noun
 **Synonyms**: high wire, delicate balance, risky path
 **Antonyms**: safe route, certainty, stability
+
+
+## Timidity
+
+**Meaning**: Shyness or lack of courage.
+**Usage**: "His timidity made him hesitant to speak in the meeting." - He was shy about expressing his views.
+**Grammar**: Noun
+**Synonyms**: shyness, bashfulness, fearfulness
+**Antonyms**: boldness, courage, confidence
+
+
+## Toil
+
+**Meaning**: Hard work.
+**Usage**: "The garden flourished after months of toil." - It took many months of hard work.
+**Grammar**: Noun; also a verb meaning to work hard
+**Synonyms**: labor, hard work, effort
+**Antonyms**: rest, leisure, relaxation
 
 
 ## Tolerant
@@ -4828,6 +4981,15 @@
 **Grammar**: Verb
 **Synonyms**: overturn, knock down, overthrow
 **Antonyms**: stabilize, uphold, secure
+
+
+## Torment
+
+**Meaning**: Severe pain or suffering; to cause someone mental or physical suffering.
+**Usage**: "Uncertainty can torment a person who has no answers." - It can cause continuing mental suffering.
+**Grammar**: Noun and verb
+**Synonyms**: anguish, suffering, torture
+**Antonyms**: comfort, relief, soothe
 
 
 ## Tow
@@ -5152,6 +5314,15 @@
 **Grammar**: Verb (present participle of vow); also used as a gerund
 **Synonyms**: promising, pledging, swearing
 **Antonyms**: renouncing, breaking a promise, withdrawing
+
+
+## Wane
+
+**Meaning**: To become weaker or decrease.
+**Usage**: "Her interest began to wane after the long delay." - Her interest gradually decreased.
+**Grammar**: Verb
+**Synonyms**: diminish, weaken, decline
+**Antonyms**: increase, strengthen, grow
 
 
 ## Wanes
