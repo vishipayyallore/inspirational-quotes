@@ -44,6 +44,6 @@ Outcome / verification:
 
 24-Aug batch: Added 14 unique words, preserved Elicit, Pragmatic, and Rhetoric, and removed consumed staging entries; see `Logs/verify-20260908-065711.txt` (all 26 OK).
 
-Reasoning summary: Added only the missing 28-Jul-2026 words to staging and retained existing canonical entries.
-Action(s) taken: Added Articulated, Caroms, Consummate, Illustrious, and Paragon in alphabetical order.
-`pwsh -NoProfile -ExecutionPolicy Bypass -File "Scripts/Verify-Vocabulary.ps1" -Root "c:/GitHub/inspirational-quotes/EnglishLearning/Vocabulary" -OutFile "Logs/verify-20261119-staging-vocabulary.txt"` -> All 26 vocabulary files OK.
+28-Jul batch: Staged Articulated, Caroms, Consummate, Illustrious, and Paragon; all 26 vocabulary files OK; see `Logs/verify-20261119-staging-vocabulary.txt`.
+
+31-Jul batch: Staged 19 requested words; Disguise already existed. Existing staging ordering issues were left unchanged. `pwsh -NoProfile -ExecutionPolicy Bypass -File "Scripts\Verify-Vocabulary.ps1" -Root "C:\GitHub\inspirational-quotes\EnglishLearning\Vocabulary" -OutFile "Logs\verify-20261205-125620.txt"` -> All 26 vocabulary files OK.
