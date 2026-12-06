@@ -2330,6 +2330,15 @@
 **Antonyms**: sincere person, honest person, genuine person
 
 
+## Iffy
+
+**Meaning**: Uncertain, doubtful, or not clearly good or safe.
+**Usage**: "The route seemed iffy, so we checked the weather before leaving." - The route's safety was uncertain.
+**Grammar**: Adjective
+**Synonyms**: uncertain, doubtful, questionable
+**Antonyms**: certain, reliable, safe
+
+
 ## Illustrious
 
 **Meaning**: Famous and respected, especially for achievements.
@@ -2337,6 +2346,15 @@
 **Grammar**: Adjective.
 **Synonyms**: distinguished, eminent, celebrated, renowned
 **Antonyms**: obscure, unknown, undistinguished
+
+
+## Immediacy
+
+**Meaning**: The quality of being urgent, instant, or happening right now.
+**Usage**: "The immediacy of the warning called for a quick response." - The warning required prompt attention.
+**Grammar**: Noun
+**Synonyms**: urgency, instantness, promptness
+**Antonyms**: delay, postponement, remoteness
 
 
 ## Impediment
@@ -2796,6 +2814,15 @@
 **Grammar**: Verb, noun
 **Synonyms**: jump, bound, advance
 **Antonyms**: fall, retreat, decline
+
+
+## Leapfrog
+
+**Meaning**: To jump over something or someone, or to skip ahead and overtake.
+**Usage**: "The new approach helped the team leapfrog several stages of development." - The team advanced past stages more quickly.
+**Grammar**: Verb, noun
+**Synonyms**: overtake, surpass, jump ahead
+**Antonyms**: lag, fall behind, trail
 
 
 ## Lexis
@@ -3768,6 +3795,15 @@
 **Grammar**: Noun
 **Synonyms**: assumption, supposition, audacity
 **Antonyms**: proof, certainty, humility
+
+
+## Probable
+
+**Meaning**: Likely to happen or be true.
+**Usage**: "Rain is probable this afternoon, so bring an umbrella." - Rain is likely, though not certain.
+**Grammar**: Adjective
+**Synonyms**: likely, plausible, expected
+**Antonyms**: unlikely, improbable, doubtful
 
 
 ## Pretender
@@ -5001,6 +5037,15 @@
 **Antonyms**: push, release, detach
 
 
+## Trailblazing
+
+**Meaning**: Pioneering or doing something new first; leading the way.
+**Usage**: "Her trailblazing research opened a new field of study." - Her work pioneered a new direction.
+**Grammar**: Adjective; also the present participle of trailblaze
+**Synonyms**: pioneering, innovative, groundbreaking
+**Antonyms**: conventional, unoriginal, imitative
+
+
 ## Trajectory
 
 **Meaning**: The path something follows through space/air/time
@@ -5035,6 +5080,15 @@
 **Grammar**: Noun
 **Synonyms**: betrayal, treachery, disloyalty
 **Antonyms**: loyalty, allegiance, fidelity
+
+
+## Tremendously
+
+**Meaning**: Hugely, enormously, or very much.
+**Usage**: "The team improved tremendously after practicing together." - The team improved by a very large amount.
+**Grammar**: Adverb
+**Synonyms**: enormously, greatly, immensely
+**Antonyms**: slightly, minimally, marginally
 
 
 ## Trenches
@@ -5359,6 +5413,15 @@
 **Grammar**: Verb, present participle of whine; also a noun
 **Synonyms**: complaining, grumbling, whimpering
 **Antonyms**: praising, accepting, contentment
+
+
+## Wiggle
+
+**Meaning**: To move from side to side with small, quick movements.
+**Usage**: "The puppy began to wiggle when it saw its owner." - The puppy moved quickly from side to side.
+**Grammar**: Verb, noun
+**Synonyms**: jiggle, wobble, sway
+**Antonyms**: stay still, remain motionless, steady
 
 
 ## Wispy
