@@ -149,8 +149,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Gather all the facts before accepting what you are told. - Panchatantra
 > 1. One's true nature will eventually be revealed. - Panchatantra
 > 1. Beware of the cunning and powerful. - Panchatantra
-> 1. Give your word with care, and keep it with honor. - Panchatantra - **Here**
-> 1. Target the source of the enemy's power. - Panchatantra
+> 1. Give your word with care, and keep it with honor. - Panchatantra
+> 1. Target the source of the enemy's power. - Panchatantra - **Here**
 > 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
 > 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra
 > 1. Greed is destructive. - Panchatantra
@@ -243,7 +243,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. You are never too old to set another goal or to dream a new dream. - C.S. Lewis
 > 1. The only person you should try to be better than is the person you were yesterday. - Anonymous
 > 1. You are stronger than you seem, braver than you believe, and smarter than you think. - Christopher Robin
-> 1. Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle. - Christian D. Larson - **Seven**
+> 1. Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle. - Christian D. Larson
 > 1. It is never too late to be what you might have been. - George Eliot
 > 1. You are braver than you believe, stronger than you seem, and smarter than you think. - A.A. Milne
 > 1. You are never too young to lead and never too old to learn. - Anonymous
@@ -253,7 +253,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Resilience is not about overcoming, it is about becoming. - Heri Salata
 > 1. Out of difficulties grow miracles. - Jean de La Bruyère
 > 1. Even the darkest night will end and the sun will rise. - Victor Hugo
-> 1. Hope is a waking dream. - Aristotle
+> 1. Hope is a waking dream. - Aristotle - **Seven**
 > 1. The strongest person is not the one who fights every battle, but the one who knows which battles to fight. - Anonymous
 > 1. The greatest victory is the one that requires no battle. - Anonymous
 
