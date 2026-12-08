@@ -148,8 +148,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Wit can overcome even the most powerful adversaries. - Panchatantra
 > 1. Gather all the facts before accepting what you are told. - Panchatantra
 > 1. One's true nature will eventually be revealed. - Panchatantra
-> 1. Beware of the cunning and powerful. - Panchatantra - **Here**
-> 1. Give your word with care, and keep it with honor. - Panchatantra
+> 1. Beware of the cunning and powerful. - Panchatantra
+> 1. Give your word with care, and keep it with honor. - Panchatantra - **Here**
 > 1. Target the source of the enemy's power. - Panchatantra
 > 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
 > 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra
@@ -233,7 +233,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. If you can dream it, you can achieve it. - Zig Ziglar
 > 1. You can, you should, and if you are brave enough to start, you will. - Stephen King
 > 1. Ships do not sink because of water around them, ships sink because of water that gets into them. - Anonymous
-> 1. The biggest adventure you can take is to live the life of your dreams. - Oprah Winfrey - **Seven**
+> 1. The biggest adventure you can take is to live the life of your dreams. - Oprah Winfrey
 > 1. What lies behind us and what lies before us are tiny matters compared to what lies within us. - Ralph Waldo Emerson
 > 1. If you want to achieve greatness, stop asking for permission. - Anonymous
 
@@ -243,7 +243,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. You are never too old to set another goal or to dream a new dream. - C.S. Lewis
 > 1. The only person you should try to be better than is the person you were yesterday. - Anonymous
 > 1. You are stronger than you seem, braver than you believe, and smarter than you think. - Christopher Robin
-> 1. Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle. - Christian D. Larson
+> 1. Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle. - Christian D. Larson - **Seven**
 > 1. It is never too late to be what you might have been. - George Eliot
 > 1. You are braver than you believe, stronger than you seem, and smarter than you think. - A.A. Milne
 > 1. You are never too young to lead and never too old to learn. - Anonymous
