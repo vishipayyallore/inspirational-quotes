@@ -47,3 +47,5 @@ Outcome / verification:
 28-Jul batch: Staged Articulated, Caroms, Consummate, Illustrious, and Paragon; all 26 vocabulary files OK; see `Logs/verify-20261119-staging-vocabulary.txt`.
 
 31-Jul batch: Staged 19 requested words; Disguise already existed. Existing staging ordering issues were left unchanged. `pwsh -NoProfile -ExecutionPolicy Bypass -File "Scripts\Verify-Vocabulary.ps1" -Root "C:\GitHub\inspirational-quotes\EnglishLearning\Vocabulary" -OutFile "Logs\verify-20261205-125620.txt"` -> All 26 vocabulary files OK.
+
+23-Jul-2026 batch: Added 23 missing entries to staging in alphabetical insertion positions; skipped words already defined in letter files or already staged. Existing staging ordering issues were left unchanged. `pwsh -NoProfile -ExecutionPolicy Bypass -File "Scripts/Verify-Vocabulary.ps1" -Root "c:/GitHub/inspirational-quotes/EnglishLearning/Vocabulary" -OutFile "Logs/verify-20261208-staging-vocabulary.txt"` -> All 26 vocabulary files OK.

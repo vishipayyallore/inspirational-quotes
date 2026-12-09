@@ -342,6 +342,14 @@
 **Antonyms**: welcomed, recalled, reinstated
 
 
+## Banishing
+
+**Meaning**: The act of forcing someone to leave a place or community.
+**Usage**: "The banishing of the dishonest adviser changed the court." - The adviser was driven away.
+**Grammar**: Noun; also the present participle of banish
+**Synonyms**: expulsion, exile, driving away
+**Antonyms**: welcoming, admission, reinstatement
+
 ## Banishment
 
 **Meaning**: The act of forcing someone to leave a place or country, often as punishment; exile.
@@ -909,6 +917,14 @@
 **Antonyms**: smooth, refined, polished
 
 
+## Coercion
+
+**Meaning**: The use of threats or pressure to force someone to act against their will.
+**Usage**: "The agreement was invalid because it was obtained through coercion." - Threats were used to force agreement.
+**Grammar**: Noun
+**Synonyms**: compulsion, force, intimidation
+**Antonyms**: free choice, consent, persuasion
+
 ## Coincidence
 
 **Meaning**: An occurrence of two or more events at the same time or place by chance.
@@ -1179,6 +1195,14 @@
 **Antonyms**: unimpressed, unaffected, underwhelmed
 
 
+## Deceit
+
+**Meaning**: Dishonest behavior intended to mislead or trick someone.
+**Usage**: "The leader's deceit damaged the trust of the people." - The leader acted dishonestly and misled them.
+**Grammar**: Noun
+**Synonyms**: deception, dishonesty, trickery
+**Antonyms**: honesty, truthfulness, sincerity
+
 ## Deceiver
 
 **Meaning**: A person who cheats, lies, or misleads others.
@@ -1278,6 +1302,14 @@
 **Antonyms**: hope, confidence, optimism
 
 
+## Despise
+
+**Meaning**: To feel strong dislike or contempt for someone or something.
+**Usage**: "She despised cruelty and spoke up for those who were mistreated." - She strongly disapproved of cruelty.
+**Grammar**: Verb
+**Synonyms**: detest, loathe, abhor
+**Antonyms**: admire, respect, cherish
+
 ## Detour
 
 **Meaning**: A longer route taken by going around something.
@@ -1367,6 +1399,14 @@
 **Synonyms**: disappointment, disillusionment, dissatisfaction
 **Antonyms**: enchantment, enthusiasm, satisfaction
 
+
+## Disparage
+
+**Meaning**: To speak about someone or something in a way that belittles or shows disrespect.
+**Usage**: "A thoughtful critic can disagree without disparaging the author." - The critic can avoid belittling the author.
+**Grammar**: Verb
+**Synonyms**: belittle, demean, denigrate
+**Antonyms**: praise, commend, honor
 
 ## Dispenser
 
@@ -1736,6 +1776,14 @@
 **Antonyms**: hopeful, proactive, optimistic
 
 
+## Fawn
+
+**Meaning**: To flatter someone excessively in order to gain favor; also, a young deer.
+**Usage**: "The courtier would fawn over the ruler to win a position." - The courtier used excessive praise to seek favor.
+**Grammar**: Verb; also a noun meaning a young deer
+**Synonyms**: flatter, grovel, toady
+**Antonyms**: criticize, defy, rebuke
+
 ## Feeble
 
 **Meaning**: Weak and lacking physical strength, force, or effectiveness.
@@ -1942,6 +1990,14 @@
 **Synonyms**: scowl, grimace, glower
 **Antonyms**: smile, grin
 
+
+## Frowned
+
+**Meaning**: Showed disapproval or displeasure, often by drawing the eyebrows together.
+**Usage**: "The teacher frowned at the careless answer." - The teacher showed disapproval.
+**Grammar**: Verb (past tense and past participle of frown)
+**Synonyms**: scowled, disapproved, objected
+**Antonyms**: smiled, approved, welcomed
 
 ## FTO
 
@@ -2708,6 +2764,14 @@
 **Antonyms**: compatible, reconcilable, harmonious, agreeable
 
 
+## Irredeemable
+
+**Meaning**: Unable to be saved, corrected, or made acceptable.
+**Usage**: "The damaged document was considered irredeemable." - It could not be restored to a usable state.
+**Grammar**: Adjective
+**Synonyms**: hopeless, irreparable, beyond recovery
+**Antonyms**: redeemable, recoverable, fixable
+
 ## Irrevocably
 
 **Meaning**: In a way that cannot be changed or undone
@@ -3248,6 +3312,14 @@
 **Antonyms**: N/A (a type of place)
 
 
+## Obligation
+
+**Meaning**: A duty or commitment that a person is expected or required to fulfill.
+**Usage**: "She met her obligation to return the borrowed book." - She fulfilled a responsibility.
+**Grammar**: Noun
+**Synonyms**: duty, responsibility, commitment
+**Antonyms**: choice, option, freedom
+
 ## Oblique
 
 **Meaning**: Indirect, slanted, or not straightforward.
@@ -3310,6 +3382,14 @@
 **Synonyms**: clear, evident, apparent
 **Antonyms**: obscure, hidden, unclear
 
+
+## Obviously
+
+**Meaning**: In a way that is clear or easy to recognize.
+**Usage**: "The instructions were obviously incomplete." - Their incompleteness was easy to see.
+**Grammar**: Adverb
+**Synonyms**: clearly, evidently, plainly
+**Antonyms**: obscurely, doubtfully, inconspicuously
 
 ## Odious
 
@@ -3437,6 +3517,14 @@
 **Antonyms**: be outwitted, be deceived, misjudge
 
 
+## Outwit
+
+**Meaning**: To defeat or gain an advantage over someone by being more clever.
+**Usage**: "The detective outwitted the thief by noticing a small clue." - The detective used greater cleverness to prevail.
+**Grammar**: Verb
+**Synonyms**: outsmart, outmaneuver, outthink
+**Antonyms**: be outsmarted, succumb, lose
+
 ## Overt
 
 **Meaning**: Open and not hidden or secret.
@@ -3545,6 +3633,14 @@
 **Antonyms**: unpave, obstruct, hinder
 
 
+## Pawn
+
+**Meaning**: A chess piece with limited movement; also, a person used by another for their own purposes, or an item given as security for a loan.
+**Usage**: "The rival treated the young adviser as a pawn in a larger scheme." - The adviser was being used to serve another person's plans.
+**Grammar**: Noun; also a verb meaning to deposit an item as security for a loan
+**Synonyms**: chessman, instrument, pledge
+**Antonyms**: principal, decision-maker, owner
+
 ## PCA
 
 **Meaning**: Principal Component Analysis, a statistical technique used to reduce data dimensions while preserving important variance.
@@ -3634,6 +3730,14 @@
 **Synonyms**: spear, lance; freshwater fish
 **Antonyms**: N/A (weapon or fish name)
 
+
+## Pinnacle
+
+**Meaning**: The highest point of something, especially the peak of achievement or success.
+**Usage**: "Winning the award was the pinnacle of her career." - It was the highest point of her professional success.
+**Grammar**: Noun
+**Synonyms**: peak, summit, apex
+**Antonyms**: bottom, base, low point
 
 ## Pitfall
 
@@ -3912,6 +4016,14 @@
 **Synonyms**: wise, cautious, judicious
 **Antonyms**: reckless, imprudent, careless
 
+
+## Psyches
+
+**Meaning**: The minds or inner selves of people.
+**Usage**: "The story explores the psyches of people facing difficult choices." - It examines their minds and inner lives.
+**Grammar**: Plural noun; singular: psyche
+**Synonyms**: minds, inner selves, souls
+**Antonyms**: bodies, physical selves
 
 ## Puff up
 
@@ -4731,6 +4843,14 @@
 **Antonyms**: fragrance, aroma, freshness
 
 
+## Stirrer
+
+**Meaning**: A person who deliberately causes trouble or conflict.
+**Usage**: "The stirrer spread rumors to turn the neighbors against one another." - The person intentionally created conflict.
+**Grammar**: Noun
+**Synonyms**: troublemaker, agitator, instigator
+**Antonyms**: peacemaker, mediator, reconciler
+
 ## Strain
 
 **Meaning**: Pressure or stress; as a verb, to stretch or pull something hard.
@@ -4812,6 +4932,22 @@
 **Antonyms**: non-submersible, surface-only, airborne
 
 
+## Subtle
+
+**Meaning**: Not obvious or easily noticed; delicate or clever in a restrained way.
+**Usage**: "The artist used a subtle change in color to suggest a new mood." - The change was delicate and not immediately obvious.
+**Grammar**: Adjective
+**Synonyms**: delicate, understated, nuanced
+**Antonyms**: obvious, blatant, conspicuous
+
+## Subtlest
+
+**Meaning**: The most subtle; the least obvious or most delicate in a group.
+**Usage**: "Of the clues, the subtlest one revealed the truth." - The least obvious clue was the decisive one.
+**Grammar**: Adjective; superlative form of subtle
+**Synonyms**: most delicate, most understated, least obvious
+**Antonyms**: most obvious, most blatant, most conspicuous
+
 ## Successively
 
 **Meaning**: Following one after another in order
@@ -4820,6 +4956,14 @@
 **Synonyms**: consecutively, sequentially, serially
 **Antonyms**: simultaneously, randomly, sporadically
 
+
+## Succumb
+
+**Meaning**: To give in to pressure, temptation, or illness; sometimes, to die from an illness or injury.
+**Usage**: "She refused to succumb to fear during the difficult journey." - She did not give in to fear.
+**Grammar**: Verb
+**Synonyms**: yield, give in, surrender
+**Antonyms**: resist, withstand, overcome
 
 ## Summon
 
@@ -4974,6 +5118,14 @@
 **Antonyms**: relief, freedom (figuratively)
 
 
+## Thwart
+
+**Meaning**: To prevent someone from carrying out a plan or to frustrate an effort.
+**Usage**: "A sudden storm thwarted the team's plan to cross the valley." - The storm prevented the plan from succeeding.
+**Grammar**: Verb
+**Synonyms**: hinder, frustrate, obstruct
+**Antonyms**: assist, enable, advance
+
 ## Tightrope
 
 **Meaning**: A rope stretched tight; also a risky, delicate situation
@@ -5072,6 +5224,22 @@
 **Synonyms**: violation, offense, breach
 **Antonyms**: obedience, compliance, observance
 
+
+## Traumatic
+
+**Meaning**: Causing severe emotional distress or deeply shocking and painful.
+**Usage**: "The traumatic event stayed in his memory for years." - The event caused lasting emotional distress.
+**Grammar**: Adjective
+**Synonyms**: distressing, shocking, harrowing
+**Antonyms**: comforting, reassuring, healing
+
+## Treachery
+
+**Meaning**: Betrayal of trust or loyalty.
+**Usage**: "The general's treachery endangered the people who trusted him." - He betrayed their trust and loyalty.
+**Grammar**: Noun
+**Synonyms**: betrayal, disloyalty, perfidy
+**Antonyms**: loyalty, faithfulness, fidelity
 
 ## Treason
 
@@ -5208,6 +5376,14 @@
 **Antonyms**: divided, split, dissenting
 
 
+## Underline
+
+**Meaning**: To draw a line beneath words; also, to emphasize or make something clear.
+**Usage**: "The speaker used the example to underline the importance of patience." - The example emphasized the point.
+**Grammar**: Verb; also a noun for a line drawn beneath text
+**Synonyms**: emphasize, highlight, stress
+**Antonyms**: downplay, obscure, de-emphasize
+
 ## Underling
 
 **Meaning**: A person in a subordinate or junior position, especially at work.
@@ -5216,6 +5392,14 @@
 **Synonyms**: subordinate, junior, assistant
 **Antonyms**: superior, supervisor, leader
 
+
+## Underneath
+
+**Meaning**: Below or beneath something.
+**Usage**: "The keys were underneath the notebook." - The notebook was on top of the keys.
+**Grammar**: Preposition or adverb
+**Synonyms**: below, beneath, under
+**Antonyms**: above, over, atop
 
 ## Unrelenting
 
