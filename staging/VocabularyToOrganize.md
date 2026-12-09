@@ -36,6 +36,15 @@
 **Antonyms**: stranger, close friend
 
 
+## Adept
+
+**Meaning**: Highly skilled or proficient; an expert.
+**Usage**: "The adept negotiator noticed the concern behind the proposal." - The negotiator showed strong skill and judgment.
+**Grammar**: Adjective; also a noun for a skilled person
+**Synonyms**: skilled, proficient, accomplished
+**Antonyms**: inept, unskilled, inexperienced
+
+
 ## Adore
 
 **Meaning**: To love deeply or regard with deep admiration; to worship.
@@ -52,6 +61,15 @@
 **Grammar**: Verb (third-person singular of afflict)
 **Synonyms**: troubles, torments, burdens, harms
 **Antonyms**: comforts, relieves, heals, soothes
+
+
+## Affront
+
+**Meaning**: An insult or offense; as a verb, to insult or offend someone.
+**Usage**: "The public accusation was an affront to her integrity." - It was a deliberate insult.
+**Grammar**: Noun, verb
+**Synonyms**: insult, offense, indignity
+**Antonyms**: compliment, praise, respect
 
 
 ## Allayed
@@ -214,6 +232,15 @@
 **Grammar**: Verb (present participle of ascend), adjective
 **Synonyms**: rising, climbing, mounting
 **Antonyms**: descending, falling, declining
+
+
+## Asocial
+
+**Meaning**: Avoiding or not seeking social interaction.
+**Usage**: "He preferred quiet evenings and was often asocial at large gatherings." - He tended to avoid social interaction.
+**Grammar**: Adjective
+**Synonyms**: withdrawn, unsociable, solitary
+**Antonyms**: sociable, outgoing, gregarious
 
 
 ## Astonished
@@ -620,6 +647,15 @@
 **Antonyms**: stops, sticks
 
 
+## Cauldron
+
+**Meaning**: A large pot used for boiling or cooking; often a witch's pot in stories.
+**Usage**: "The cook stirred the stew in a large iron cauldron." - The cauldron was a deep pot used for cooking.
+**Grammar**: Noun
+**Synonyms**: kettle, cooking pot, boiler
+**Antonyms**: N/A (no direct antonym)
+
+
 ## CDF
 
 **Meaning**: Cumulative Distribution Function; gives the probability that a random variable is less than or equal to a specific value.
@@ -890,6 +926,15 @@
 **Antonyms**: clarify, explain, confirm
 
 
+## Confront
+
+**Meaning**: To face someone or something directly, especially to challenge or deal with a problem.
+**Usage**: "She chose to confront the problem before it grew worse." - She faced it directly instead of avoiding it.
+**Grammar**: Verb
+**Synonyms**: face, challenge, address
+**Antonyms**: avoid, evade, ignore
+
+
 ## Conjure
 
 **Meaning**: To make something appear by magic or imagine it.
@@ -979,6 +1024,15 @@
 **Antonyms**: denotation, literal meaning
 
 
+## Consciously
+
+**Meaning**: Knowingly and with awareness or intention.
+**Usage**: "She consciously chose to listen before responding." - She made the choice deliberately and with awareness.
+**Grammar**: Adverb
+**Synonyms**: knowingly, deliberately, intentionally
+**Antonyms**: unconsciously, unknowingly, unintentionally
+
+
 ## Consequences
 
 **Meaning**: Results or effects that happen after an action.
@@ -1040,6 +1094,15 @@
 **Grammar**: Verb (past tense of converge)
 **Synonyms**: merged, met, joined
 **Antonyms**: diverged, separated, dispersed
+
+
+## Convince
+
+**Meaning**: To cause someone to believe something or agree to do something.
+**Usage**: "The clear evidence convinced the council to reconsider its decision." - The evidence persuaded the council to change its view.
+**Grammar**: Verb
+**Synonyms**: persuade, assure, satisfy
+**Antonyms**: dissuade, discourage, deter
 
 
 ## Coop
@@ -1221,6 +1284,15 @@
 **Antonyms**: honesty, truthfulness, transparency
 
 
+## Deceptive
+
+**Meaning**: Misleading or likely to make someone believe something false.
+**Usage**: "The deceptive headline promised more than the article delivered." - The headline gave a misleading impression.
+**Grammar**: Adjective
+**Synonyms**: misleading, dishonest, deceitful
+**Antonyms**: honest, truthful, straightforward
+
+
 ## Decoy
 
 **Meaning**: A fake thing used to trick or distract someone.
@@ -1291,6 +1363,15 @@
 **Grammar**: Adjective
 **Synonyms**: eager, keen, longing
 **Antonyms**: reluctant, indifferent, unconcerned
+
+
+## Desolation
+
+**Meaning**: A state of emptiness, great sadness, or ruin.
+**Usage**: "The abandoned town's desolation was visible in its empty streets." - The town appeared deserted and ruined.
+**Grammar**: Noun
+**Synonyms**: devastation, emptiness, bleakness
+**Antonyms**: prosperity, liveliness, comfort
 
 
 ## Despair
@@ -1568,6 +1649,15 @@
 **Grammar**: Verb
 **Synonyms**: expel, remove, drive out
 **Antonyms**: admit, welcome, retain
+
+
+## Elevating
+
+**Meaning**: Raising something to a higher position or uplifting someone's spirits or outlook.
+**Usage**: "Her encouraging words were elevating the team's mood." - They lifted the team's spirits.
+**Grammar**: Verb (present participle of elevate); also an adjective
+**Synonyms**: uplifting, raising, inspiring
+**Antonyms**: lowering, depressing, demoralizing
 
 
 ## Elongated
@@ -2737,6 +2827,15 @@
 **Antonyms**: loyalists, honest supporters, allies
 
 
+## Intrinsically
+
+**Meaning**: Naturally or essentially, by the nature of something itself.
+**Usage**: "The two values are intrinsically linked." - Their connection is part of their essential nature.
+**Grammar**: Adverb
+**Synonyms**: inherently, essentially, innately
+**Antonyms**: extrinsically, externally, incidentally
+
+
 ## Intuitively
 
 **Meaning**: By instinct or natural feeling, without conscious reasoning.
@@ -3231,6 +3330,15 @@
 **Antonyms**: experienced, worldly, cautious, discerning
 
 
+## Niceties
+
+**Meaning**: Fine details or subtle distinctions; also, polite or formal social conventions.
+**Usage**: "The mediator explained the legal niceties before the agreement was signed." - The mediator clarified the fine details.
+**Grammar**: Plural noun; singular: nicety
+**Synonyms**: details, subtleties, courtesies
+**Antonyms**: coarseness, impoliteness, discourtesy
+
+
 ## Nicked
 
 **Meaning**: Cut or damaged slightly; also British slang for stolen
@@ -3506,6 +3614,15 @@
 **Grammar**: Verb (past participle of outdo); also used as an adjective
 **Synonyms**: surpassed, exceeded, outperformed
 **Antonyms**: underperformed, fell short, was surpassed
+
+
+## Outmaneuver
+
+**Meaning**: To gain an advantage over someone by using more skillful or clever tactics.
+**Usage**: "The smaller team outmaneuvered its rival by changing strategy quickly." - It won an advantage through clever moves.
+**Grammar**: Verb
+**Synonyms**: outwit, outsmart, outflank
+**Antonyms**: be outmaneuvered, be outwitted, lose
 
 
 ## Outsmart
@@ -4195,6 +4312,15 @@
 **Antonyms**: resisted, persisted, hardened
 
 
+## Relic
+
+**Meaning**: An object, custom, or practice that has survived from an earlier time.
+**Usage**: "The ancient seal is a relic of the kingdom's earliest days." - It is an object preserved from the past.
+**Grammar**: Noun
+**Synonyms**: artifact, remnant, vestige
+**Antonyms**: modern creation, new object, innovation
+
+
 ## Reluctant
 
 **Meaning**: Not willing, hesitant, or holding back.
@@ -4526,6 +4652,15 @@
 **Grammar**: Noun
 **Synonyms**: assault, blockade, encirclement
 **Antonyms**: relief, peace, protection
+
+
+## Simmered
+
+**Meaning**: Cooked slowly just below boiling; figuratively, kept anger or another feeling restrained.
+**Usage**: "The soup simmered while he kept his frustration to himself." - Simmered describes both slow cooking and restrained emotion.
+**Grammar**: Verb (past tense and past participle of simmer)
+**Synonyms**: cooked gently, stewed, smoldered
+**Antonyms**: boiled rapidly, cooled, expressed openly
 
 
 ## Skepticism
@@ -5044,6 +5179,15 @@
 **Grammar**: Adjective; technical term in data analysis
 **Synonyms**: balanced, equal, reciprocal
 **Antonyms**: asymmetric, unbalanced
+
+
+## Taint
+
+**Meaning**: To spoil, contaminate, or stain something; also, a trace of something undesirable.
+**Usage**: "The false report could taint the group's reputation." - It could damage how others viewed the group.
+**Grammar**: Verb, noun
+**Synonyms**: contaminate, stain, corrupt
+**Antonyms**: cleanse, purify, preserve
 
 
 ## Tamed
