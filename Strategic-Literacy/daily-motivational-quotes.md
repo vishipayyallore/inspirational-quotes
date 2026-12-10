@@ -79,8 +79,8 @@
 ## Calamity & Dreams
 
 > Most people let calamity trigger fears in their minds; only a few allow it to stir up dreams in their hearts.
-
-_— Undefeatable Krishna_
+>
+> _— Undefeatable Krishna_
 
 ## Calamity & Dreams (Short)
 
@@ -101,8 +101,8 @@ _— Undefeatable Krishna_
 ## Emotions & Life's Rainbow
 
 > Every emotion coursing through a human heart is valid and important in shaping and coloring the rainbow of life.
-
-_— The Lord of Love, p. 25_
+>
+> _— The Lord of Love, p. 25_
 
 ## Love, Trust & Confidentiality
 
@@ -123,4 +123,3 @@ _— The Lord of Love, p. 25_
 ## Love & Relationship Essence
 
 > Love is to a relationship what fragrance is to a flower; just as a flower loses its essence without fragrance, a relationship loses its essence without love.
-

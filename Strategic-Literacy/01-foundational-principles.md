@@ -150,8 +150,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. One's true nature will eventually be revealed. - Panchatantra
 > 1. Beware of the cunning and powerful. - Panchatantra
 > 1. Give your word with care, and keep it with honor. - Panchatantra
-> 1. Target the source of the enemy's power. - Panchatantra - **Here**
-> 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
+> 1. Target the source of the enemy's power. - Panchatantra
+> 1. Strike at the enemy's source of strength to defeat him. - Panchatantra - **Here**
 > 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra
 > 1. Greed is destructive. - Panchatantra
 > 1. Excessive desire for wealth or possessions is harmful. - Panchatantra
@@ -253,7 +253,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Resilience is not about overcoming, it is about becoming. - Heri Salata
 > 1. Out of difficulties grow miracles. - Jean de La Bruyère
 > 1. Even the darkest night will end and the sun will rise. - Victor Hugo
-> 1. Hope is a waking dream. - Aristotle - **Seven**
+> 1. Hope is a waking dream. - Aristotle
 > 1. The strongest person is not the one who fights every battle, but the one who knows which battles to fight. - Anonymous
 > 1. The greatest victory is the one that requires no battle. - Anonymous
 
@@ -263,7 +263,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. You can not cross the sea merely by standing and staring at the water. - Rabindranath Tagore
 > 1. Do something today that your future self will thank you for. - Anonymous
 > 1. Do not wait. The time will never be just right. - Napoleon Hill
-> 1. Act as if what you do makes a difference. It does. - William James
+> 1. Act as if what you do makes a difference. It does. - William James - **Seven**
 
 ## Mindset and Perspective
 
