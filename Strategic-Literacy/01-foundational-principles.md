@@ -151,8 +151,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Beware of the cunning and powerful. - Panchatantra
 > 1. Give your word with care, and keep it with honor. - Panchatantra
 > 1. Target the source of the enemy's power. - Panchatantra
-> 1. Strike at the enemy's source of strength to defeat him. - Panchatantra - **Here**
-> 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra
+> 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
+> 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra - **Here**
 > 1. Greed is destructive. - Panchatantra
 > 1. Excessive desire for wealth or possessions is harmful. - Panchatantra
 > 1. A fool's ears are deaf to wisdom. - Panchatantra
@@ -263,7 +263,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. You can not cross the sea merely by standing and staring at the water. - Rabindranath Tagore
 > 1. Do something today that your future self will thank you for. - Anonymous
 > 1. Do not wait. The time will never be just right. - Napoleon Hill
-> 1. Act as if what you do makes a difference. It does. - William James - **Seven**
+> 1. Act as if what you do makes a difference. It does. - William James
 
 ## Mindset and Perspective
 
@@ -273,7 +273,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. You Do not have to control your thoughts. You just have to stop letting them control you. - Dan Millman
 > 1. It is not the mountain we conquer but ourselves. - Edmund Hillary
 > 1. Do not be pushed around by the fears in your mind. Be led by the dreams in your heart. - Roy T. Bennett
-> 1. The way to get started is to quit talking and begin doing. - Walt Disney
+> 1. The way to get started is to quit talking and begin doing. - Walt Disney - **Seven**
 
 ## Courage and Bravery
 

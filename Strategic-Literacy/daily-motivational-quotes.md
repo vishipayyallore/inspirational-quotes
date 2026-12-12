@@ -123,3 +123,7 @@
 ## Love & Relationship Essence
 
 > Love is to a relationship what fragrance is to a flower; just as a flower loses its essence without fragrance, a relationship loses its essence without love.
+
+## Quiet Growth & Resilience
+
+> Growth rarely announces itself in the moment—it shows up when you look back and realize what used to rattle you no longer does.
