@@ -764,6 +764,15 @@
 **Antonyms**: vulnerability, exposure, openness
 
 
+## Cliche
+
+**Meaning**: An overused phrase or idea that has lost originality or impact.
+**Usage**: "The slogan became a cliche after repeated use." - The phrase was familiar but no longer felt fresh.
+**Grammar**: Noun
+**Synonyms**: platitude, commonplace, truism
+**Antonyms**: original phrase, fresh idea, innovation
+
+
 ## Clinched
 
 **Meaning**: Secured or finalized something successfully.
@@ -953,6 +962,15 @@
 **Antonyms**: honest, sincere, straightforward
 
 
+## Cocky
+
+**Meaning**: Overconfident and arrogantly sure of oneself.
+**Usage**: "His cocky attitude made the team distrust his judgment." - Excessive confidence came across as arrogance.
+**Grammar**: Adjective
+**Synonyms**: arrogant, boastful, conceited
+**Antonyms**: humble, modest, unassuming
+
+
 ## Coarse
 
 **Meaning**: Rough, not smooth; also rude or lacking refinement.
@@ -995,6 +1013,15 @@
 **Grammar**: Verb
 **Synonyms**: honor, celebrate, remember
 **Antonyms**: forget, disregard, dishonor
+
+
+## Composure
+
+**Meaning**: Calmness and self-control, especially in a difficult situation.
+**Usage**: "She kept her composure during the tense meeting." - Calm self-control helped her respond thoughtfully.
+**Grammar**: Noun
+**Synonyms**: calmness, poise, serenity
+**Antonyms**: agitation, panic, disarray
 
 
 ## Committed
@@ -1157,6 +1184,15 @@
 **Grammar**: Noun (plural of coup)
 **Synonyms**: overthrows, takeovers, power grabs, seizures
 **Antonyms**: successions, restorations, stability, continuity
+
+
+## Courteous
+
+**Meaning**: Polite, respectful, and considerate toward others.
+**Usage**: "The courteous host listened carefully and welcomed every guest." - Respectful behavior created a positive atmosphere.
+**Grammar**: Adjective
+**Synonyms**: polite, respectful, civil
+**Antonyms**: rude, disrespectful, discourteous
 
 
 ## Courtesan
@@ -1660,6 +1696,15 @@
 **Antonyms**: lowering, depressing, demoralizing
 
 
+## Elite
+
+**Meaning**: The best or highest-ranking people or things in a group.
+**Usage**: "The elite team was selected from the strongest candidates." - Elite describes people or things regarded as superior.
+**Grammar**: Adjective; noun
+**Synonyms**: select, top, premier
+**Antonyms**: ordinary, rank-and-file, inferior
+
+
 ## Elongated
 
 **Meaning**: Made longer or stretched out.
@@ -1676,6 +1721,15 @@
 **Grammar**: Verb
 **Synonyms**: weaken, disempower, enfeeble, undermine
 **Antonyms**: strengthen, empower, fortify, invigorate
+
+
+## Emanate
+
+**Meaning**: To flow out, arise, or be sent out from a source.
+**Usage**: "A sense of calm seemed to emanate from the experienced leader." - The feeling appeared to spread outward from the source.
+**Grammar**: Verb
+**Synonyms**: radiate, issue, arise
+**Antonyms**: absorb, suppress, withdraw
 
 
 ## Emblem
@@ -1757,6 +1811,15 @@
 **Grammar**: Adjective; also the past tense and past participle of encumber
 **Synonyms**: burdened, weighed down, hampered, hindered
 **Antonyms**: unburdened, free, unimpeded
+
+
+## Endures
+
+**Meaning**: Lasts for a long time or suffers and bears difficulty patiently.
+**Usage**: "The ancient structure endures despite centuries of hardship." - It continues to exist through difficult conditions.
+**Grammar**: Verb (third-person singular of endure)
+**Synonyms**: lasts, persists, tolerates
+**Antonyms**: fades, ends, surrenders
 
 
 ## Engrossed
@@ -2215,6 +2278,15 @@
 **Antonyms**: filled, smoothed, charged fairly
 
 
+## Graciousness
+
+**Meaning**: Kindness, politeness, and generosity in behavior.
+**Usage**: "His graciousness toward every visitor made the meeting welcoming." - Kind and courteous conduct showed generosity of manner.
+**Grammar**: Noun
+**Synonyms**: kindness, courtesy, generosity
+**Antonyms**: rudeness, harshness, meanness
+
+
 ## Grandeur
 
 **Meaning**: Impressive beauty, scale, or majesty.
@@ -2429,6 +2501,24 @@
 **Grammar**: Plural noun (singular: horn)
 **Synonyms**: animal horns; alternatives, choices (in the dilemma expression)
 **Antonyms**: N/A (no direct antonym)
+
+
+## Humiliate
+
+**Meaning**: To embarrass or make someone feel deeply ashamed.
+**Usage**: "The manager chose to criticize privately instead of humiliate the employee." - Private correction avoids public shame.
+**Grammar**: Verb
+**Synonyms**: embarrass, shame, degrade
+**Antonyms**: dignify, praise, honor
+
+
+## Humility
+
+**Meaning**: Modesty and a lack of excessive pride.
+**Usage**: "His humility allowed him to accept feedback and improve." - Modesty helped him remain open to learning.
+**Grammar**: Noun
+**Synonyms**: modesty, humbleness, unpretentiousness
+**Antonyms**: pride, arrogance, vanity
 
 
 ## Hunch
@@ -2683,6 +2773,15 @@
 **Antonyms**: avoidable, escapable, preventable
 
 
+## Infancy
+
+**Meaning**: The earliest stage of life or the beginning stage of a development.
+**Usage**: "The project was in its infancy, so plans were still changing." - It was only at an early stage of development.
+**Grammar**: Noun
+**Synonyms**: beginnings, childhood, emergence
+**Antonyms**: maturity, adulthood, completion
+
+
 ## Infamous
 
 **Meaning**: Famous for a bad reason; notorious.
@@ -2690,6 +2789,15 @@
 **Grammar**: Adjective
 **Synonyms**: notorious, disreputable, scandalous
 **Antonyms**: reputable, honorable, celebrated
+
+
+## Inflected
+
+**Meaning**: Changed in form, especially a word changed to show grammar or a voice changed in pitch.
+**Usage**: "She inflected the noun to show possession." - The word's form changed to express a grammatical relationship.
+**Grammar**: Verb (past tense and past participle); adjective
+**Synonyms**: modified, altered, varied
+**Antonyms**: unchanged, unmodified, unchanged form
 
 
 ## Infiltrated
@@ -2780,6 +2888,15 @@
 **Grammar**: Adjective
 **Synonyms**: disrespectful, impudent, impertinent
 **Antonyms**: respectful, polite, courteous
+
+
+## Intangible
+
+**Meaning**: Unable to be touched or physically measured; abstract or difficult to define.
+**Usage**: "Trust is an intangible asset that grows through consistent action." - Trust has real value but no physical form.
+**Grammar**: Adjective
+**Synonyms**: abstract, incorporeal, nonphysical
+**Antonyms**: tangible, physical, concrete
 
 
 ## Intervene
@@ -3256,6 +3373,15 @@
 **Grammar**: Adjective; informal and insulting
 **Synonyms**: foolish, idiotic, senseless
 **Antonyms**: sensible, intelligent, wise
+
+
+## Morphological
+
+**Meaning**: Related to form or structure, especially the structure of words or organisms.
+**Usage**: "The morphological analysis compared prefixes and word endings." - The study examined the structure of words.
+**Grammar**: Adjective
+**Synonyms**: structural, form-related, anatomical
+**Antonyms**: unstructured, formless, nonstructural
 
 
 ## Mortality
@@ -3865,6 +3991,15 @@
 **Antonyms**: safeguard, advantage, benefit
 
 
+## Pitfalls
+
+**Meaning**: Hidden dangers or traps that can cause problems.
+**Usage**: "Identifying pitfalls early helped the team avoid costly mistakes." - Hidden risks became visible before they caused harm.
+**Grammar**: Noun (plural of pitfall)
+**Synonyms**: traps, hazards, risks
+**Antonyms**: safeguards, advantages, protections
+
+
 ## Pivotal
 
 **Meaning**: Critically important; something that something else turns on
@@ -3872,6 +4007,15 @@
 **Grammar**: Adjective
 **Synonyms**: crucial, critical, key
 **Antonyms**: trivial, minor, insignificant
+
+
+## Plague
+
+**Meaning**: A deadly disease; also a persistent problem or source of trouble.
+**Usage**: "Technical debt can plague a project for years." - The persistent problem continues to cause difficulty.
+**Grammar**: Noun, verb
+**Synonyms**: disease, epidemic, affliction
+**Antonyms**: health, relief, cure
 
 
 ## Plausible
@@ -3908,6 +4052,15 @@
 **Grammar**: Proper noun (abbreviation; probability term)
 **Synonyms**: point probability function, discrete probability function, mass function
 **Antonyms**: CDF (cumulative probability), PDF (continuous density), interval-only estimate
+
+
+## Poise
+
+**Meaning**: Graceful balance and calm confidence in appearance or behavior.
+**Usage**: "She handled the surprise question with poise." - Calm confidence helped her respond gracefully.
+**Grammar**: Noun
+**Synonyms**: composure, balance, elegance
+**Antonyms**: awkwardness, nervousness, agitation
 
 
 ## Poses
@@ -4132,6 +4285,15 @@
 **Grammar**: Adjective
 **Synonyms**: wise, cautious, judicious
 **Antonyms**: reckless, imprudent, careless
+
+
+## Psyche
+
+**Meaning**: The mind or soul, including a person's inner thoughts and emotions.
+**Usage**: "The novel explored the psyche of a leader under pressure." - It examined the character's inner life.
+**Grammar**: Noun
+**Synonyms**: mind, soul, inner self
+**Antonyms**: body, physical self
 
 
 ## Psyches
@@ -4672,6 +4834,15 @@
 **Antonyms**: trust, confidence, credulity
 
 
+## Slacking
+
+**Meaning**: Being lazy or avoiding necessary work.
+**Usage**: "He stopped slacking and began preparing for the deadline." - He shifted from avoiding work to active effort.
+**Grammar**: Verb (present participle); informal noun
+**Synonyms**: idling, loafing, shirking
+**Antonyms**: working, striving, being diligent
+
+
 ## Slandered
 
 **Meaning**: Made a false spoken statement that harmed someone's reputation.
@@ -4697,6 +4868,15 @@
 **Grammar**: Verb (past tense of slump)
 **Synonyms**: sagged, drooped, declined
 **Antonyms**: rose, straightened, rebounded
+
+
+## Snap
+
+**Meaning**: To break suddenly; to take a quick photo; or to lose one's temper.
+**Usage**: "The branch will snap in the wind." - The object breaks suddenly under pressure.
+**Grammar**: Verb, noun
+**Synonyms**: break, click, crack
+**Antonyms**: bend, mend, remain calm
 
 
 ## Snapped
@@ -5065,6 +5245,15 @@
 **Grammar**: Adjective, noun
 **Synonyms**: underwater-capable, dive-capable, submersible craft
 **Antonyms**: non-submersible, surface-only, airborne
+
+
+## Subservient
+
+**Meaning**: Excessively obedient or willing to serve another person or authority.
+**Usage**: "A subservient team may hesitate to challenge a flawed plan." - Excessive obedience can prevent necessary criticism.
+**Grammar**: Adjective
+**Synonyms**: obedient, submissive, deferential
+**Antonyms**: independent, assertive, defiant
 
 
 ## Subtle
@@ -5493,6 +5682,15 @@
 **Antonyms**: stillness, steadiness, composure
 
 
+## Tyranny
+
+**Meaning**: Cruel, oppressive, or unjust rule.
+**Usage**: "The citizens resisted tyranny and demanded fair representation." - Unjust government provoked resistance.
+**Grammar**: Noun
+**Synonyms**: despotism, oppression, dictatorship
+**Antonyms**: democracy, freedom, justice
+
+
 ## Ulterior
 
 **Meaning**: Hidden or secret, especially when referring to a motive.
@@ -5544,6 +5742,15 @@
 **Grammar**: Preposition or adverb
 **Synonyms**: below, beneath, under
 **Antonyms**: above, over, atop
+
+## Unfold
+
+**Meaning**: To open up or reveal something gradually.
+**Usage**: "The full story began to unfold during the investigation." - Details were revealed progressively over time.
+**Grammar**: Verb
+**Synonyms**: reveal, develop, open
+**Antonyms**: conceal, close, hide
+
 
 ## Unrelenting
 
