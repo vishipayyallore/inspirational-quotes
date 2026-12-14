@@ -127,3 +127,7 @@
 ## Quiet Growth & Resilience
 
 > Growth rarely announces itself in the moment—it shows up when you look back and realize what used to rattle you no longer does.
+
+## Rest & Renewal
+
+> Rest is part of the rhythm—recharge deeply today so you meet tomorrow with steady strength and a clear mind.

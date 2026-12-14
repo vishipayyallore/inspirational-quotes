@@ -72,6 +72,15 @@
 **Antonyms**: compliment, praise, respect
 
 
+## Alight
+
+**Meaning**: To land or settle on a surface; as an adjective, burning or illuminated.
+**Usage**: "A bird alighted on the branch, while the nearby lantern remained alight." - The verb means to land; the adjective means burning. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Verb; also an adjective
+**Synonyms**: land, settle, descend; burning, aflame
+**Antonyms**: take off, depart; extinguished, dark
+
+
 ## Allayed
 
 **Meaning**: Calmed or reduced fear, worry, or concern.
@@ -88,6 +97,24 @@
 **Grammar**: Verb (present participle of allay)
 **Synonyms**: easing, calming, soothing
 **Antonyms**: intensifying, aggravating, worsening
+
+
+## Ally
+
+**Meaning**: A person or group that supports another; also, to join with someone in support.
+**Usage**: "The neighboring communities allied to protect the shared river." - They joined together for a common purpose. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun and verb
+**Synonyms**: supporter, partner, associate
+**Antonyms**: opponent, adversary, enemy
+
+
+## Amber
+
+**Meaning**: A yellow-brown fossil resin, or the yellow-brown color of that resin.
+**Usage**: "The setting sun cast an amber glow across the garden." - Amber describes a warm yellow-brown color. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun and adjective
+**Synonyms**: golden-brown, yellow-brown, resin
+**Antonyms**: N/A (no direct antonym)
 
 
 ## Amenities
@@ -142,6 +169,15 @@
 **Grammar**: Adjective; also the present participle of amuse
 **Synonyms**: funny, entertaining, humorous
 **Antonyms**: boring, serious, tedious
+
+
+## Annihilation
+
+**Meaning**: The complete destruction or elimination of something.
+**Usage**: "The agreement prevented the annihilation of the town's historic archive." - The archive was saved from total destruction. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun
+**Synonyms**: destruction, devastation, obliteration
+**Antonyms**: creation, preservation, restoration
 
 
 ## Anxiety
@@ -349,6 +385,15 @@
 **Grammar**: Adjective, adverb
 **Synonyms**: wrong, askew, amiss
 **Antonyms**: right, straight, as planned
+
+
+## Bait
+
+**Meaning**: Something used to attract or tempt someone, often into a trap.
+**Usage**: "The misleading offer was bait designed to draw people into a bad deal." - The offer was used as a lure. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun and verb
+**Synonyms**: lure, enticement, decoy
+**Antonyms**: deterrent, repellent, warning
 
 
 ## Banal
@@ -647,6 +692,15 @@
 **Antonyms**: stops, sticks
 
 
+## Cat's-paws
+
+**Meaning**: A person used by someone else as a tool to carry out that person's plans.
+**Usage**: "The rival used the unwitting messenger as a cat's-paw to spread the rumor." - The messenger was manipulated to serve another's purpose. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun; plural: cat's-paws
+**Synonyms**: pawn, dupe, instrument
+**Antonyms**: mastermind, instigator, independent agent
+
+
 ## Cauldron
 
 **Meaning**: A large pot used for boiling or cooking; often a witch's pot in stories.
@@ -762,6 +816,15 @@
 **Grammar**: Noun
 **Synonyms**: fortress, stronghold, refuge
 **Antonyms**: vulnerability, exposure, openness
+
+
+## Civility
+
+**Meaning**: Polite and respectful behavior, especially in difficult interactions.
+**Usage**: "They discussed the disagreement with civility." - They remained courteous despite differing views. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun
+**Synonyms**: politeness, courtesy, respectfulness
+**Antonyms**: rudeness, discourtesy, incivility
 
 
 ## Cliche
@@ -1051,6 +1114,15 @@
 **Antonyms**: denotation, literal meaning
 
 
+## Conqueror
+
+**Meaning**: A person who defeats an opponent or successfully overcomes a challenge.
+**Usage**: "The conqueror treated the defeated people with fairness." - The winner showed restraint after gaining victory. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun
+**Synonyms**: victor, vanquisher, winner
+**Antonyms**: loser, defeated opponent
+
+
 ## Consciously
 
 **Meaning**: Knowingly and with awareness or intention.
@@ -1076,6 +1148,15 @@
 **Grammar**: Verb
 **Synonyms**: comfort, reassure, soothe
 **Antonyms**: distress, upset, discourage
+
+
+## Conspicuous
+
+**Meaning**: Easily seen or noticed; attracting attention.
+**Usage**: "Her conspicuous effort encouraged the rest of the team." - Her contribution was easy for everyone to notice. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective
+**Synonyms**: noticeable, prominent, obvious
+**Antonyms**: inconspicuous, subtle, obscure
 
 
 ## Consummate
@@ -1302,6 +1383,15 @@
 **Synonyms**: deception, dishonesty, trickery
 **Antonyms**: honesty, truthfulness, sincerity
 
+## Deceive
+
+**Meaning**: To cause someone to believe something that is not true; to mislead.
+**Usage**: "A clear record makes it harder for rumors to deceive the public." - Deceive means to mislead someone. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Verb
+**Synonyms**: mislead, trick, fool
+**Antonyms**: inform, enlighten, tell the truth
+
+
 ## Deceiver
 
 **Meaning**: A person who cheats, lies, or misleads others.
@@ -1461,6 +1551,15 @@
 **Grammar**: Noun
 **Synonyms**: predicament, quandary, difficult choice
 **Antonyms**: clear choice, easy decision
+
+
+## Dimly
+
+**Meaning**: In a faint, unclear, or not very bright manner.
+**Usage**: "She could dimly see the trail through the morning fog." - She could see it, but not clearly. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adverb
+**Synonyms**: faintly, vaguely, weakly
+**Antonyms**: clearly, brightly, distinctly
 
 
 ## Disarray
@@ -1658,6 +1757,15 @@
 **Grammar**: Adjective
 **Synonyms**: huge, immense, gigantic, colossal
 **Antonyms**: tiny, minute, small
+
+
+## Explicate
+
+**Meaning**: To explain or interpret something in detail.
+**Usage**: "The teacher asked the students to explicate the poem's central image." - They were asked to explain its meaning carefully. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Verb
+**Synonyms**: explain, clarify, interpret
+**Antonyms**: obscure, confuse, complicate
 
 
 ## Exhaust
@@ -1911,6 +2019,15 @@
 **Antonyms**: modest, frugal, economical
 
 
+## Fabulous
+
+**Meaning**: Extremely good, impressive, or enjoyable.
+**Usage**: "The class celebrated a fabulous performance by the young musicians." - The performance was exceptionally good. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective
+**Synonyms**: wonderful, excellent, remarkable
+**Antonyms**: awful, poor, ordinary
+
+
 ## Fatal
 
 **Meaning**: Causing death, deadly, or extremely serious.
@@ -2027,6 +2144,15 @@
 **Antonyms**: hiding, concealing, downplaying
 
 
+## Flaw
+
+**Meaning**: A defect or weakness that reduces the quality or effectiveness of something.
+**Usage**: "The reviewer identified one flaw in an otherwise strong argument." - The argument had a specific weakness. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun
+**Synonyms**: defect, fault, weakness
+**Antonyms**: strength, virtue, perfection
+
+
 ## Fleece
 
 **Meaning**: 1. The wool of a sheep. 2. A soft, warm fabric. 3. As a verb, to cheat someone out of money.
@@ -2088,6 +2214,15 @@
 **Grammar**: Verb
 **Synonyms**: incite, provoke, stir up
 **Antonyms**: calm, discourage, quell
+
+
+## Forging
+
+**Meaning**: Making or shaping something; also, moving ahead with strength, or creating a false copy or document.
+**Usage**: "The team kept forging ahead while the craftsperson was forging a new tool." - The first use means advancing; the second means making. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Verb (present participle of forge); also a noun
+**Synonyms**: making, shaping, advancing; falsifying
+**Antonyms**: abandoning, retreating; authenticating
 
 
 ## Formidable
@@ -3105,6 +3240,15 @@
 **Antonyms**: lag, fall behind, trail
 
 
+## Legwork
+
+**Meaning**: Practical groundwork or effort needed to complete a task.
+**Usage**: "Careful legwork helped the volunteers find everyone who needed support." - Their practical research and effort made the work effective. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun, usually uncountable
+**Synonyms**: groundwork, research, preparation
+**Antonyms**: inaction, neglect
+
+
 ## Lexis
 
 **Meaning**: The total set of words in a language
@@ -3563,6 +3707,15 @@
 **Antonyms**: direct, straight, explicit
 
 
+## Oblivion
+
+**Meaning**: The state of being forgotten, or a condition of complete unawareness.
+**Usage**: "Without preservation, the community's stories might slip into oblivion." - They might be forgotten completely. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun
+**Synonyms**: forgetfulness, obscurity, nothingness
+**Antonyms**: remembrance, recognition, awareness
+
+
 ## Obscure
 
 **Meaning**: As a verb, to hide or make something unclear; as an adjective, not known or not easily understood.
@@ -3768,6 +3921,15 @@
 **Synonyms**: outsmart, outmaneuver, outthink
 **Antonyms**: be outsmarted, succumb, lose
 
+## Overarching
+
+**Meaning**: Including or influencing all parts of something; main or comprehensive.
+**Usage**: "The overarching goal was to make the service accessible to everyone." - The goal applied to the entire effort. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective
+**Synonyms**: comprehensive, overall, all-embracing
+**Antonyms**: limited, specific, minor
+
+
 ## Overt
 
 **Meaning**: Open and not hidden or secret.
@@ -3954,6 +4116,15 @@
 **Grammar**: Adjective
 **Synonyms**: relevant, applicable, germane
 **Antonyms**: irrelevant, unrelated, immaterial
+
+
+## Perturbed
+
+**Meaning**: Worried, upset, or disturbed.
+**Usage**: "She felt perturbed by the sudden change but calmly asked for details." - She was concerned and unsettled. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective; also the past tense and past participle of perturb
+**Synonyms**: troubled, anxious, unsettled
+**Antonyms**: calm, composed, untroubled
 
 
 ## PI
@@ -4320,6 +4491,15 @@
 **Grammar**: Noun (plural of pursuer)
 **Synonyms**: chasers, trackers, hunters
 **Antonyms**: fugitives, escapees, those being pursued
+
+
+## Pyrrhic
+
+**Meaning**: Describing a victory achieved at such great cost that it is almost a defeat.
+**Usage**: "The costly win was pyrrhic because the team lost the resources it needed next." - The victory came at an unsustainable price. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective
+**Synonyms**: costly, ruinous, hollow
+**Antonyms**: decisive, worthwhile, beneficial
 
 
 ## Ragtag
@@ -4708,6 +4888,15 @@
 **Antonyms**: exonerate, absolve, vindicate
 
 
+## Scarcity
+
+**Meaning**: A shortage or insufficient supply of something.
+**Usage**: "During the drought, water scarcity required careful conservation." - There was not enough water to meet every need. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Noun
+**Synonyms**: shortage, lack, insufficiency
+**Antonyms**: abundance, plenty, surplus
+
+
 ## Scoffed
 
 **Meaning**: Spoke or acted with derision or contempt
@@ -4870,6 +5059,15 @@
 **Antonyms**: rose, straightened, rebounded
 
 
+## Smolders
+
+**Meaning**: Burns slowly without flames; figuratively, remains intense but restrained, as anger can.
+**Usage**: "A small ember smolders beneath the ash, while resentment smolders when it is left unspoken." - The verb describes slow burning or suppressed intensity. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Verb (third-person singular of smolder)
+**Synonyms**: simmers, glows, seethes
+**Antonyms**: extinguishes, cools, subsides
+
+
 ## Snap
 
 **Meaning**: To break suddenly; to take a quick photo; or to lose one's temper.
@@ -4940,6 +5138,15 @@
 **Grammar**: Verb, noun
 **Synonyms**: nap, doze, catnap
 **Antonyms**: wake, rise, alertness
+
+
+## Soiled
+
+**Meaning**: Made dirty or stained.
+**Usage**: "The careful reader returned the book without leaving its pages soiled." - The pages were kept clean. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective; also the past tense and past participle of soil
+**Synonyms**: dirty, stained, sullied
+**Antonyms**: clean, spotless, unblemished
 
 
 ## Solitary
@@ -5424,6 +5631,15 @@
 **Antonyms**: counterargument, rebuttal, refutation
 
 
+## Thrives
+
+**Meaning**: Grows, develops, or flourishes successfully.
+**Usage**: "A garden thrives when its plants receive enough light and care." - It grows well under favorable conditions. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Verb (third-person singular of thrive)
+**Synonyms**: flourishes, prospers, grows
+**Antonyms**: declines, withers, deteriorates
+
+
 ## Throne
 
 **Meaning**: A ceremonial seat for a king or queen; also, royal power or authority.
@@ -5466,6 +5682,15 @@
 **Grammar**: Noun
 **Synonyms**: high wire, delicate balance, risky path
 **Antonyms**: safe route, certainty, stability
+
+
+## Timid
+
+**Meaning**: Shy or lacking confidence, especially because of fear.
+**Usage**: "Though timid at first, he gradually grew comfortable speaking in the group." - He was initially shy and hesitant. This word appeared in the 20-Jul-2026 list.
+**Grammar**: Adjective
+**Synonyms**: shy, fearful, hesitant
+**Antonyms**: confident, bold, courageous
 
 
 ## Timidity
