@@ -153,8 +153,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Target the source of the enemy's power. - Panchatantra
 > 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
 > 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra
-> 1. Greed is destructive. - Panchatantra - **Here**
-> 1. Excessive desire for wealth or possessions is harmful. - Panchatantra
+> 1. Greed is destructive. - Panchatantra
+> 1. Excessive desire for wealth or possessions is harmful. - Panchatantra - **Here**
 > 1. A fool's ears are deaf to wisdom. - Panchatantra
 > 1. Never advise fools. - Panchatantra
 
@@ -286,13 +286,13 @@ And when we do wrong to others, that too finds its way back — in this life, or
 
 ## Leadership and Influence
 
-> 1. Find a group of people who challenge and inspire you; spend a lot of time with them, and it will change your life. - Amy Poehler - **Seven**
+> 1. Find a group of people who challenge and inspire you; spend a lot of time with them, and it will change your life. - Amy Poehler
 > 1. The greatest weapon in any battle is patience. - Anonymous
 > 1. The greatest leader is not necessarily the one who does the greatest things. He is the one that gets the best out of the people. - Ronald Reagan
 > 1. The only person you are destined to become is the person you decide to be. - Ralph Waldo Emerson
 > 1. The function of leadership is to produce more leaders, not more followers. - Ralph Nader
 > 1. The best way to lead is by example. - Anonymous
-> 1. Great leaders are not defined by the absence of weakness, but rather by the presence of clear strengths. - John Zenger
+> 1. Great leaders are not defined by the absence of weakness, but rather by the presence of clear strengths. - John Zenger - **Seven**
 > 1. To handle yourself, use your head; to handle others, use your heart. - Eleanor Roosevelt
 > 1. Leadership is not about being in charge. It is about taking care of those in your charge. - Simon Sinek
 > 1. Leadership is the capacity to translate vision into reality. - Warren Bennis

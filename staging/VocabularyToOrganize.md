@@ -2998,6 +2998,15 @@
 **Antonyms**: gratitude, thankfulness, appreciation
 
 
+## Insatiable
+
+**Meaning**: Impossible to satisfy or fill; always wanting more.
+**Usage**: "She had an insatiable curiosity about how languages work." - She was never satisfied with what she had already learned.
+**Grammar**: Adjective
+**Synonyms**: unquenchable, voracious, avid
+**Antonyms**: satisfied, content, satiable
+
+
 ## Inscrutable
 
 **Meaning**: Impossible or very difficult to understand or interpret.
