@@ -313,3 +313,15 @@
 ## Mindful Response & Direction
 
 > Small, intentional shifts in how you respond today can change the direction of your entire week.
+
+## Focus & Letting Go
+
+> Peace of mind comes from focusing on what is in your hands today and gently releasing what isn't.
+
+## One Step at a Time
+
+> You don't need to carry the whole week on your shoulders today—just finish the step right in front of you with care and calm.
+
+## Quiet Progress & Self-Appreciation
+
+> Give yourself credit for the quiet progress you made this week—even the small, steady efforts count.

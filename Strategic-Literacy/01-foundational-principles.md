@@ -154,8 +154,8 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Strike at the enemy's source of strength to defeat him. - Panchatantra
 > 1. To achieve victory, one must neutralize the enemy's primary source of strength. - Panchatantra
 > 1. Greed is destructive. - Panchatantra
-> 1. Excessive desire for wealth or possessions is harmful. - Panchatantra - **Here**
-> 1. A fool's ears are deaf to wisdom. - Panchatantra
+> 1. Excessive desire for wealth or possessions is harmful. - Panchatantra
+> 1. A fool's ears are deaf to wisdom. - Panchatantra - **Here**
 > 1. Never advise fools. - Panchatantra
 
 ## Perseverance
@@ -292,7 +292,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. The only person you are destined to become is the person you decide to be. - Ralph Waldo Emerson
 > 1. The function of leadership is to produce more leaders, not more followers. - Ralph Nader
 > 1. The best way to lead is by example. - Anonymous
-> 1. Great leaders are not defined by the absence of weakness, but rather by the presence of clear strengths. - John Zenger - **Seven**
+> 1. Great leaders are not defined by the absence of weakness, but rather by the presence of clear strengths. - John Zenger
 > 1. To handle yourself, use your head; to handle others, use your heart. - Eleanor Roosevelt
 > 1. Leadership is not about being in charge. It is about taking care of those in your charge. - Simon Sinek
 > 1. Leadership is the capacity to translate vision into reality. - Warren Bennis
@@ -302,7 +302,7 @@ And when we do wrong to others, that too finds its way back — in this life, or
 > 1. Real change, enduring change, happens one step at a time. - Ruth Bader Ginsburg
 > 1. The future is not something we enter, but something we create. - Leonard Sweet
 > 1. Your life does not get better by chance; it gets better by change. - Jim Rohn
-> 1. If you are not willing to risk the usual, you will have to settle for the ordinary. - Jim Rohn
+> 1. If you are not willing to risk the usual, you will have to settle for the ordinary. - Jim Rohn - **Seven**
 > 1. The best time to plant a tree was 20 years ago. The second best time is now. - Chinese Proverb
 > 1. We know what we are, but know not what we may be. It serves as a reminder that our future selves are not limited by who we are today. - William Shakespeare
 
