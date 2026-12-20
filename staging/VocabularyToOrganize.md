@@ -530,6 +530,15 @@
 **Antonyms**: refusal, withdrawal, surrender
 
 
+## Big Data
+
+**Meaning**: Data whose size, speed of arrival, or variety makes it difficult to process with ordinary tools.
+**Usage**: "The railway uses big data from millions of sensor readings to predict delays." - Data mining can reveal patterns in these readings.
+**Grammar**: Uncountable noun phrase
+**Synonyms**: large-scale data, massive datasets
+**Antonyms**: small data (in contrast)
+
+
 ## Binary
 
 **Meaning**: Having or using only two possible values or states.
@@ -971,6 +980,15 @@
 **Antonyms**: conceals, withholds, hides
 
 
+## Confine
+
+**Meaning**: To limit someone or something to a particular place, subject, or range.
+**Usage**: "Please confine your comments to the budget." - Discuss only the budget.
+**Grammar**: Verb, often followed by "to"
+**Synonyms**: restrict, limit, contain
+**Antonyms**: free, release, expand
+
+
 ## Confinement
 
 **Meaning**: The state of being kept within limits or held in a restricted place; imprisonment.
@@ -978,6 +996,15 @@
 **Grammar**: Noun
 **Synonyms**: imprisonment, detention, captivity
 **Antonyms**: freedom, release, liberty
+
+
+## Confluence
+
+**Meaning**: A place where rivers meet, or a coming together of ideas or influences.
+**Usage**: "The town grew at the confluence of two rivers." - The rivers join there.
+**Grammar**: Noun
+**Synonyms**: junction, convergence, merging
+**Antonyms**: divergence, separation
 
 
 ## Conforms
@@ -1195,6 +1222,15 @@
 **Antonyms**: noncontender, spectator, bystander
 
 
+## Contrasting
+
+**Meaning**: Showing a clear difference, sometimes by being opposite.
+**Usage**: "The twins have contrasting tastes in music." - They like very different styles.
+**Grammar**: Adjective; present participle of contrast
+**Synonyms**: different, dissimilar, opposing
+**Antonyms**: similar, alike, matching
+
+
 ## Converged
 
 **Meaning**: Came together from different directions to meet at one point. In ML/AI, it means an algorithm reached a stable solution.
@@ -1366,6 +1402,15 @@
 **Antonyms**: data expansion, data enlargement
 
 
+## Data Science
+
+**Meaning**: The field of turning data into useful knowledge. It uses statistics to find and assess patterns, data mining to discover relationships, and machine learning (ML) to make predictions. Databases and information technology (IT) support this work, while human-computer interaction (HCI) helps people use the results.
+**Usage**: "We used data science to predict which bus routes would be busiest." - Data science (DS) can work with small datasets as well as big data.
+**Grammar**: Uncountable noun phrase; abbreviated DS
+**Synonyms**: data analytics, statistical computing (related fields)
+**Antonyms**: N/A (no direct antonym)
+
+
 ## Dazzled
 
 **Meaning**: Blinded by a bright light or brilliance; strongly impressed.
@@ -1480,6 +1525,15 @@
 **Grammar**: Verb
 **Synonyms**: overthrow, unseat, dethrone
 **Antonyms**: enthrone, crown, appoint
+
+
+## Deprived
+
+**Meaning**: Lacking basic necessities or denied something important.
+**Usage**: "The storm deprived the village of clean water." - Villagers lost access to a basic need.
+**Grammar**: Adjective; past tense and past participle of deprive
+**Synonyms**: disadvantaged, needy, underserved
+**Antonyms**: privileged, well-off
 
 
 ## Desirous
@@ -2270,6 +2324,15 @@
 **Antonyms**: serious, important, weighty
 
 
+## Frontiers
+
+**Meaning**: Borders between territories or the outer limits of current knowledge.
+**Usage**: "New telescopes are pushing back the frontiers of astronomy." - They help us see beyond what we knew before.
+**Grammar**: Plural noun; singular frontier
+**Synonyms**: borders, boundaries, limits
+**Antonyms**: interiors, centers (for territories)
+
+
 ## Frown
 
 **Meaning**: To draw the eyebrows together or make a facial expression showing disapproval or displeasure.
@@ -2530,6 +2593,15 @@
 **Antonyms**: fresh pasture, green forage
 
 
+## HCI
+
+**Meaning**: Human-Computer Interaction, the study of how people use computers and how to make that interaction easier.
+**Usage**: "The HCI team watched people buy tickets on a touchscreen." - They wanted to see which steps confused users.
+**Grammar**: Noun; initialism
+**Synonyms**: human-computer interaction, human-machine interaction (broader term)
+**Antonyms**: N/A (no direct antonym)
+
+
 ## Hearth
 
 **Meaning**: The floor of a fireplace, or the home as a symbol of warmth.
@@ -2658,11 +2730,20 @@
 
 ## Hunch
 
-**Meaning**: A feeling or guess based on intuition
-**Usage**: "I used Hunch in a sentence today to improve my vocabulary." - Practice sentence for daily speaking and writing.
+**Meaning**: A gut feeling or guess based on intuition rather than proof.
+**Usage**: "I had a hunch that the keys were still in the car." - I suspected it but had not checked.
 **Grammar**: Noun, verb
 **Synonyms**: intuition, inkling, suspicion
 **Antonyms**: certainty, proof, verification
+
+
+## Hung
+
+**Meaning**: Suspended or placed something in a hanging position. To be "hung up on" something is to be unable to stop thinking about it.
+**Usage**: "I hung the picture but got hung up on whether it was straight." - The first use describes placement; the second describes worry.
+**Grammar**: Verb; past tense and past participle of hang
+**Synonyms**: suspended, dangled; fixated on
+**Antonyms**: took down, removed; let go of
 
 
 ## Hurled
@@ -3222,6 +3303,15 @@
 **Antonyms**: unlatched, opened, released
 
 
+## Lattices
+
+**Meaning**: Open grids made of strips or lines that cross one another.
+**Usage**: "The vines climbed the wooden lattices." - The crossing strips supported the plants.
+**Grammar**: Plural noun; singular lattice
+**Synonyms**: grids, trellises, crisscross patterns
+**Antonyms**: N/A (no direct antonym)
+
+
 ## Lavishness
 
 **Meaning**: Extreme luxury or extravagance, especially in spending or display.
@@ -3609,6 +3699,15 @@
 **Antonyms**: experienced, worldly, cautious, discerning
 
 
+## Neurotic
+
+**Meaning**: Excessively anxious or worried, often with strong emotional reactions.
+**Usage**: "I get neurotic about missing flights." - The speaker informally describes worrying too much.
+**Grammar**: Adjective; can sound critical when used about someone else
+**Synonyms**: anxious, overly worried, high-strung
+**Antonyms**: calm, relaxed, composed
+
+
 ## Niceties
 
 **Meaning**: Fine details or subtle distinctions; also, polite or formal social conventions.
@@ -3654,6 +3753,15 @@
 **Antonyms**: therefore, consequently, accordingly
 
 
+## Notation
+
+**Meaning**: A system of signs or symbols used to record information.
+**Usage**: "In musical notation, a rest marks a pause." - A symbol tells the musician when to be silent.
+**Grammar**: Noun
+**Synonyms**: system of symbols, symbolic representation
+**Antonyms**: N/A (no direct antonym)
+
+
 ## Notoriously
 
 **Meaning**: In a way that is widely known, especially for something bad or undesirable.
@@ -3697,6 +3805,15 @@
 **Grammar**: Noun
 **Synonyms**: convent, abbey, religious house
 **Antonyms**: N/A (a type of place)
+
+
+## Nurtured
+
+**Meaning**: Cared for someone or something and helped them grow or develop.
+**Usage**: "Her teacher nurtured her interest in science." - The teacher encouraged her curiosity.
+**Grammar**: Verb; past tense and past participle of nurture
+**Synonyms**: fostered, encouraged, cared for
+**Antonyms**: neglected, discouraged, stifled
 
 
 ## Obligation
@@ -3803,6 +3920,15 @@
 **Grammar**: Adjective
 **Synonyms**: frequently told, familiar, repeated
 **Antonyms**: new, unheard-of, rarely told
+
+
+## OLAP
+
+**Meaning**: Online Analytical Processing, a way to quickly analyze large amounts of data from several angles.
+**Usage**: "We used OLAP to compare sales by region, product, and month." - Each category offers a different view of the same sales.
+**Grammar**: Noun; acronym
+**Synonyms**: online analytical processing, multidimensional analysis
+**Antonyms**: N/A (no direct antonym)
 
 
 ## Oppressive
@@ -4304,6 +4430,15 @@
 **Grammar**: Noun
 **Synonyms**: dilemma, difficulty, bind, quandary
 **Antonyms**: solution, advantage, ease
+
+
+## Predicate
+
+**Meaning**: The part of a sentence that tells what the subject does or is. As a verb, to predicate something of a subject means to assert it about that subject; to predicate something on an idea means to base it on that idea.
+**Usage**: "The children planted a tree." - "Planted a tree" is the predicate. In "The plan is predicated on steady funding," the plan assumes that funding will continue.
+**Grammar**: Noun or verb
+**Synonyms**: assert, state, base on (verb)
+**Antonyms**: deny, contradict (for assert)
 
 
 ## Prefer
@@ -4841,6 +4976,15 @@
 **Grammar**: Noun, adjective
 **Synonyms**: competitor, challenger, opponent
 **Antonyms**: ally, partner, supporter
+
+
+## Rodent
+
+**Meaning**: A mammal, such as a rat or mouse, whose front teeth keep growing and are used for gnawing.
+**Usage**: "A squirrel is a rodent." - It uses its sharp front teeth to open nuts.
+**Grammar**: Countable noun
+**Synonyms**: N/A (rats and mice are examples)
+**Antonyms**: N/A (no direct antonym)
 
 
 ## Rung
@@ -5550,6 +5694,15 @@
 **Antonyms**: fall short, trail, underperform
 
 
+## Surveillance
+
+**Meaning**: Close watching or monitoring of a person, place, or activity.
+**Usage**: "The museum keeps the gallery under video surveillance." - Cameras monitor the room.
+**Grammar**: Uncountable noun
+**Synonyms**: monitoring, observation, watch
+**Antonyms**: N/A (privacy is a contrasting idea)
+
+
 ## SVD
 
 **Meaning**: Singular Value Decomposition, a matrix factorization method where $A = U \Sigma V^T$.
@@ -5620,6 +5773,15 @@
 **Grammar**: Noun, verb (present participle)
 **Synonyms**: leather curing, sunbathing, bronzing
 **Antonyms**: paling, untanned skin, rawhide state
+
+
+## Tedious
+
+**Meaning**: Boring and tiring because something takes too long or involves repetition.
+**Usage**: "Copying hundreds of names by hand was tedious." - The same task grew tiresome.
+**Grammar**: Adjective
+**Synonyms**: boring, tiresome, monotonous
+**Antonyms**: engaging, interesting, stimulating
 
 
 ## Tendered
@@ -5860,6 +6022,15 @@
 **Grammar**: Adjective
 **Synonyms**: cliche, hackneyed, stale
 **Antonyms**: original, fresh, novel
+
+
+## Triumphed
+
+**Meaning**: Won a great victory or succeeded despite difficulties.
+**Usage**: "Our team triumphed over the defending champions." - The team won a difficult contest.
+**Grammar**: Verb; past tense and past participle of triumph (20 July vocabulary)
+**Synonyms**: won, prevailed, succeeded
+**Antonyms**: lost, failed, was defeated
 
 
 ## TRP
